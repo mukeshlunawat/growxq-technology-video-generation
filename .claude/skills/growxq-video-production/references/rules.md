@@ -130,3 +130,4 @@ Sources merged: the owner's `OWNER_RULES.md` (written for a previous agent syste
 - **Brand spelling (2026-12-18):** show `growxq.com` everywhere; never show a spelled-out version. Voice text is "GrowXQ.com"; check the word timings and listen.
 - **Endings:** every video ends on a spoken call to action that is also on the end card, worded differently from earlier videos (see video-history). No countdowns or "pause and do it now".
 - **Desktop app takes:** record only while the app being shown is in front (check the foreground window first), close sidebars, and stop if a private window appears. Worked example: `Tools and downloads/growxq-remotion/examples/claude-cowork`.
+- **No paid-plan lines (2026-12-28):** never say or show that a feature is only on paid plans, or similar pricing notes. Focus on what it is, where it is, how to navigate and use it, and what it does behind the screen.
