@@ -2,7 +2,7 @@
 
 Status: for owner review. Nothing is recorded, voiced or rendered until you say GO.
 Theme: <ink ground / paper ground / ...>, accent <colour>, why. Voice: to be chosen by you (Smallest.ai or Sarvam, and voice name).
-Reference film for the quality bar: `Reference/claude-code-for-complete-beginners.mp4`. Three things this video does better than it and than the previous GrowXQ film: 1) ... 2) ... 3) ...
+Reference film for the quality bar: `reference/claude-code-for-complete-beginners.mp4`. Three things this video does better than it and than the previous GrowXQ film: 1) ... 2) ... 3) ...
 
 ## Hooks (recommended: #<n>)
 1. <hook> (why it breaks a belief)

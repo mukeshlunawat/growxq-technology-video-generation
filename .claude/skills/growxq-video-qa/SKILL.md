@@ -5,18 +5,20 @@ description: Quality-check and package a GrowXQ video before delivery. Use when 
 
 # QA and delivery
 
+**Run QA as a team** (rules section 12): start `growxq-qa-script`, `growxq-qa-visual`, `growxq-qa-audio` and `growxq-qa-sync` in parallel on the same cut, then give their reports to `growxq-qa-lead`, which adds the mechanical checks below, sorts the findings and names the worker who fixes each one. Send each finding to that worker, then re-run only the specialists whose area changed.
+
 Never approve because files exist. State concrete findings with numbers and frames. A QA tool call (or a sub-agent's "no issues") is not a review until you have looked at full-size frames and written down what you saw.
 
 ## 1. Mechanical checks
 ```
-node "Tools and downloads/growxq-remotion/scripts/qa/verify.mjs" <slug> "<final.mp4>" "<final.srt>"
+node "tools/growxq-remotion/scripts/qa/verify.mjs" <slug> "<final.mp4>" "<final.srt>"
 ```
 Checks: 1920x1080; constant 30 fps (`r_frame_rate` = `avg_frame_rate` = 30/1); runtime equals the voice timeline; loudness about -14 LUFS; true peak below -1 dB; music still present in the last 5 s (end card); no voice gap over 1.8 s; SRT has no split currency or hyphen words, no line over 44 characters, GrowXQ spelled correctly. Any FAIL is blocking.
-Also run `Tools and downloads/growxq-remotion/scripts/rec/fps-check.mjs` on screen takes (distinct frames per second, video stream only) when smoothness is in question.
+Also run `tools/growxq-remotion/scripts/rec/fps-check.mjs` on screen takes (distinct frames per second, video stream only) when smoothness is in question.
 
 ## 2. Frame review (you, not a tool)
 ```
-node "Tools and downloads/growxq-remotion/scripts/qa/contact-sheet.mjs" "<final.mp4>" <outDir> "[boundary seconds...]"
+node "tools/growxq-remotion/scripts/qa/contact-sheet.mjs" "<final.mp4>" <outDir> "[boundary seconds...]"
 ```
 Produces a 15-frame contact sheet and full-size cut-out and cut-in frames at every scene boundary. Open them at full size (the `Read` tool shows images) and check, writing a finding for each:
 - every storyboard shot exists, runtime matches;
@@ -29,7 +31,7 @@ Produces a 15-frame contact sheet and full-size cut-out and cut-in frames at eve
 - captions: GrowXQ, currency, hyphens, line length, no cue straddling a cut.
 
 ## 3. Reference comparison
-Open `Reference/claude-code-for-complete-beginners.mp4` and the previous GrowXQ film. State in writing where this film is **visibly better** (the 3 improvements promised in the pre-go package). "No visible improvement", or a storyboard that could pass for a slideshow, is **blocking**.
+Open `reference/claude-code-for-complete-beginners.mp4` and the previous GrowXQ film. State in writing where this film is **visibly better** (the 3 improvements promised in the pre-go package). "No visible improvement", or a storyboard that could pass for a slideshow, is **blocking**.
 
 ## 4. Findings format
 ```
@@ -48,8 +50,8 @@ Fix blockers (max 3 revision loops). A rejected cut restarts at research/script/
 - Disclosures written: staged clicks, blurred areas, freeze frames, made-up data, accounts changed.
 
 ## 6. Packaging and delivery
-- Title copy: two options (plain benefit, no code-speak). Thumbnail when asked or at packaging (GrowXQ brand, big readable text).
+- Titles, description and thumbnail come from `growxq-packager` (rules section 11): eye-catching titles, overselling allowed but true to what the video shows; SEO description with chapters; thumbnail with the plain video name as main text.
 - SRT matches the burned-in captions.
 - Production log from `.claude/skills/growxq-video-production/references/templates/production-log.md` with the **timecoded plan table**.
-- Deliver to `Final files/<name>/`: final mp4, srt, `Parts/`, `LICENSES.md`, production log. Show the plan table and the findings in chat.
+- Deliver to `output/<name>/`: final mp4, srt, `Parts/`, `LICENSES.md`, production log; then `node scripts/sync-drive.mjs <slug>` to the shared Drive folder and update the tracker row. Show the plan table and the findings in chat.
 - **Never publish, upload, post or send.** Ask first; say what would go where.

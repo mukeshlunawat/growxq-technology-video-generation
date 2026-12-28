@@ -1,0 +1,121 @@
+{
+  "provider": "smallest",
+  "voice": "reva",
+  "model": "lightning_v3.1_pro",
+  "speed": 0.88,
+  "scenes": [
+    {
+      "gap": [
+        0.5,
+        0.5,
+        0.4
+      ],
+      "sentences": [
+        "Typing is slower than we think.",
+        "Your thoughts run ahead, while your fingers try to catch up.",
+        "We learned AI tools and automation to save time, but never noticed how much time typing takes.",
+        "Talking keeps up with your thinking, and that's where Claude's new quick write comes in."
+      ]
+    },
+    {
+      "gap": [
+        0.4
+      ],
+      "sentences": [
+        "Quick write is part of the Claude desktop app.",
+        "Hold one key, talk, and clean text lands where your cursor is, in most apps, like your email or a document."
+      ]
+    },
+    {
+      "gap": [
+        0.4
+      ],
+      "sentences": [
+        "Turn it on in Settings, Desktop app, Quick write, and switch on Dictate anywhere.",
+        "A Mac will also ask for Accessibility and Microphone access."
+      ]
+    },
+    {
+      "gap": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "sentences": [
+        "On a Mac, hold Right Command to talk.",
+        "Add Right Option to ask Claude to write for you.",
+        "Right Option alone lets you type your request instead.",
+        "The Windows keys are on screen."
+      ]
+    },
+    {
+      "gap": [
+        0.4,
+        0.6,
+        0.4,
+        0.4,
+        0.4
+      ],
+      "sentences": [
+        "Picture a client, Meera from Shah Textiles, who has emailed about her GST notice.",
+        "Click into your reply, hold Right Command, and talk the way you think.",
+        "Get a word wrong, add an um, then say fifteen days and change your mind to ten.",
+        "Let go.",
+        "The grammar is fixed, the um is gone, and only the ten days are kept.",
+        "It tidies the sentence, so it reads as if you had typed it with care."
+      ]
+    },
+    {
+      "gap": [
+        0.4,
+        0.4
+      ],
+      "sentences": [
+        "The last line still sounds blunt.",
+        "Select it, hold Right Command and Right Option, and say, make it polite and short.",
+        "It is rewritten in place."
+      ]
+    },
+    {
+      "gap": [
+        0.4,
+        0.4
+      ],
+      "sentences": [
+        "Can't talk out loud?",
+        "Select a clause in her engagement letter, hold Right Option, and type the words shorter, same meaning.",
+        "Then check it, because wording help isn't legal review."
+      ]
+    },
+    {
+      "gap": [],
+      "sentences": [
+        "It works the same for file notes, invoice reminders and budget commentary."
+      ]
+    },
+    {
+      "gap": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "sentences": [
+        "Before you send, read every name and amount.",
+        "What you say, and any text you select, is sent to Claude to be processed.",
+        "Your audio isn't stored, and your requests sit in a quick write list you can delete in Settings, Privacy.",
+        "So keep client details within your firm's policy."
+      ]
+    },
+    {
+      "gap": [
+        0.4,
+        0.6
+      ],
+      "sentences": [
+        "That key was always on your keyboard.",
+        "Now it types your client replies as you talk, and you do the final read.",
+        "Follow GrowXQ for the next lesson."
+      ]
+    }
+  ]
+}

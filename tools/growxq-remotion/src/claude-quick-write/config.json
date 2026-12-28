@@ -1,0 +1,50 @@
+{
+  "title": "GrowXQ - Claude Quick Write",
+  "theme": "dark",
+  "pre": [
+    0.2,
+    0.4,
+    0.4,
+    0.4,
+    0.4,
+    0.4,
+    0.4,
+    0.4,
+    0.4,
+    0.4
+  ],
+  "tail": [
+    0.8,
+    0.8,
+    0.8,
+    0.8,
+    0.8,
+    0.8,
+    0.8,
+    0.8,
+    0.8,
+    3.6
+  ],
+  "chapters": {
+    "names": [
+      "Why",
+      "What",
+      "Set up",
+      "Try it",
+      "Limits"
+    ],
+    "map": [
+      0,
+      1,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4
+    ]
+  },
+  "folder": "Claude Quick Write"
+}

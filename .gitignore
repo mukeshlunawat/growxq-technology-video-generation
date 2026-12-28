@@ -1,30 +1,42 @@
-node_modules/
-out/
+# --- secrets: the keys file lives in the repo root but is never committed ---
 .env
 .env.*
 !.env.example
-*.log
-.DS_Store
+
+# --- working folders: kept in git as empty folders (README / .gitkeep only) ---
+# finished videos, parts, QA, research for each video
+output/*
+!output/README.md
+# raw screen takes
+footage/*
+!footage/README.md
+!footage/.gitkeep
+# reference films
+reference/*
+!reference/README.md
+
+# --- generated per video inside the Remotion kit (the repo is public) ---
 **/public-*/vo/parts/
 **/public-*/footage/
-Tools and downloads/earshot/.venv/
-Tools and downloads/growxq-remotion/bin/
-Final files/*/Parts/*
-!Final files/*/Parts/.gitkeep
-Raw footage/**
-!Raw footage/**/
-!Raw footage/**/.gitkeep
-
-Reference/*.mp4
-Final files/**/*.mp4
-
-# voice files and recordings are never committed (the repo is public)
 **/public*/vo/**/*.wav
 **/public*/vo/**/*.flac
 **/public*/vo/**/*.mp3
-**/scratch/
-*.mkv
-__pycache__/
 **/vo-b64/
-# the sound tool is cloned here by setup.ps1
-Tools and downloads/earshot/*
+**/scratch/
+tools/growxq-remotion/bin/
+
+# --- tools installed by setup.sh / setup.cmd ---
+node_modules/
+tools/earshot/*
+tools/hyperframes/node_modules/
+
+# --- machine-local ---
+.claude/state/
+out/
+*.log
+*.mkv
+.DS_Store
+__pycache__/
+
+# Per-video working media (voice, takes, sfx copies); the shared copy lives in Google Drive
+tools/growxq-remotion/public-*/
