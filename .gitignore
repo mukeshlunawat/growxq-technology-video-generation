@@ -26,3 +26,5 @@ Final files/**/*.mp4
 *.mkv
 __pycache__/
 **/vo-b64/
+# the sound tool is cloned here by setup.ps1
+Tools and downloads/earshot/*

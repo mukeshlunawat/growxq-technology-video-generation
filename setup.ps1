@@ -13,7 +13,13 @@ New-Item -ItemType Directory -Force "$root\Tools and downloads\hyperframes" | Ou
 Push-Location "$root\Tools and downloads\hyperframes"; if (-not (Test-Path package.json)) { npm init -y | Out-Null }; npm install hyperframes@0.10.23; Pop-Location
 $env:HYPERFRAMES_NO_TELEMETRY = '1'
 $es = "$root\Tools and downloads\earshot"
-if (-not (Test-Path $es)) { git clone https://github.com/Leonxlnx/earshot $es; git -C $es checkout 7a7f7c5 }
+if (-not (Test-Path "$es\pyproject.toml")) {
+  # the folder already holds a tracked file, so clone elsewhere and copy the tool in
+  $tmp = Join-Path $env:TEMP ("earshot-" + [guid]::NewGuid().ToString('N'))
+  git clone -q https://github.com/Leonxlnx/earshot $tmp; git -C $tmp -c advice.detachedHead=false checkout -q 7a7f7c5
+  New-Item -ItemType Directory -Force $es | Out-Null
+  Get-ChildItem -Force $tmp | Where-Object { $_.Name -ne '.git' } | ForEach-Object { Copy-Item $_.FullName $es -Recurse -Force }
+}
 if (Get-Command python -ErrorAction SilentlyContinue) { python -m venv "$es\.venv"; & "$es\.venv\Scripts\pip.exe" install $es } else { Write-Warning "Python missing: earshot skipped (the kit already ships 5 ready sound effects)." }
 Write-Host "5/5 API keys"
 $envFile = Join-Path $HOME '.growxq\.env'
