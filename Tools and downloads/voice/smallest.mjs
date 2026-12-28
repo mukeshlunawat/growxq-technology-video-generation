@@ -4,13 +4,9 @@
 //   node smallest.mjs say <voiceId> <out.wav> "text" [speed]
 import fs from 'node:fs';
 import path from 'node:path';
+import { loadKey } from '../growxq-remotion/scripts/env.mjs';
 
-const env = fs.readFileSync('C:/Users/Roshan/.growxq/.env', 'utf8');
-const key = env.match(/^[ \t]*SMALLEST_API_KEY[ \t]*=[ \t]*["']?([^"'\s]+)/m)?.[1];
-if (!key) {
-  console.log('SMALLEST_API_KEY is empty. Paste your key after the = in C:/Users/Roshan/.growxq/.env and save.');
-  process.exit(1);
-}
+const key = loadKey('SMALLEST_API_KEY');
 const BASE = 'https://api.smallest.ai/waves/v1';
 const auth = { Authorization: `Bearer ${key}` };
 

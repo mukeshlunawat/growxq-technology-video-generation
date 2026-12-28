@@ -12,6 +12,13 @@ Source for each lives in `Tools and downloads/growxq-remotion/src/<name>`, logs 
 | 5 | Claude in Chrome: your assistant inside the browser `chrome-video` | 2026-12-09/10 | 3:07 | hook: a normal chatbot can't log in; real recordings of install, side panel, a tax-form job; limits; end card with social glyphs | delivered, team liked it; planned to become the base template | real recordings with staged-click disclosures; review-1 changes; parts workflow; S5 zoom in/out between clips still open |
 | 6 | What are Claude Skills `skills-video` | 2026-12-11 | 2:15 | repeat problem, what a skill is, Claude picks the right one, make one (one continuous take), use next month, examples, cautions, end card | delivered; part 4 re-recorded after "looks like screenshots" | one-take recording rule, Capptivo look, device control |
 | 7 | Claude Skills: company PPT `ppt-video` | 2026-12-12/14 | 2:57 (was 3:22) | hook: same request Monday and Thursday gives different-looking decks; real skill creation and `/` call; drawn example decks | revision 1 done 2026-12-14; part 5 gap and pace open | smoothness measurement, honest logs, lag rule, end card socials, ink theme with paper cards |
+| 8 | Workflow Automation Part 1 | 2026-12-18 | 2:00 | one task, two ways | delivered | tool-neutral series ("say AI"), light paper theme |
+| 9 | Workflow Automation Part 2 | 2026-12-18 | 1:38 | first workflow in n8n | delivered | reva about 165 wpm |
+| 10 | 29 short learning videos (v01-v29), voiced | 2026-12-21 | about 1:15-1:30 each | silent originals given reva voice, scenes stretched to fit | delivered to the team; not for YouTube | per-part stretch factors logged |
+| 11 | Claude computer use (v2) | 2026-12-22 | 2:41 | Excel pivot demo, real settings recording on the owner's PC | delivered | re-render part N+1 when scene N changes; real recording beats drawn settings |
+| 12 | Types of prompting | 2026-12-22 | 2:27 | zero shot to prompt chaining, expense labelling demo | delivered | real claude.ai recording with made-up data |
+| 13 | Workflow Automation Part 3 (v2) `workflow-part3v2` | 2026-12-24 | 2:58 | Part 3 intro, the problem and time by hand, workflow overview, node by node, branches 2-3 fast, real run and re-run, AI JSON tip, JSON in description | delivered, not published | private test n8n + Mailpit, slow takes in Claude's own browser, email blur by injected CSS, own music track, workflow JSON next to the film |
+| 14 | Workflow Automation Part 3 (v3) `workflow-part3v3` | 2026-12-26 | 9:07 | rebuilt for viewers new to n8n: built from an empty canvas, each node explained, set up by drag and drop and run; branches 2-3 by copy and change; full run, re-run, publish; AI JSON tip | delivered, not published (replaces v2 in place) | stills approved first; 12:33 slow take; page-load flashes frozen to the loaded page; 8-chapter bar; own F major track |
 
 ## Visual vocabulary that worked
 Push slides between scenes (18 frames, no crossfade); pop-in cards with overshoot; chapter pills top right with logo top left; paper caption box in its own bottom band; follow-cursor zoom on a rounded window with big shadow; large cursor with click ripple, hidden while typing and during time-lapse; green filled highlighter boxes; step pill above the screen window ("1 Ask for a skill" ...); end card with logo, follow line and three social glyphs.
@@ -21,3 +28,5 @@ Push slides between scenes (18 frames, no crossfade); pop-in cards with overshoo
 - Voice pace nearer 140-165 wpm while speaking (the PPT film measured about 172).
 - A real thumbnail for each film.
 - Listening checks of sound effects by the owner.
+
+- **Claude Cowork (2026-12-28, parts in review):** hook "a client sent 'everything', 40 files", then upload-in-batches vs give-the-folder. New-joiner analogy, real desktop takes, ending: "the next time a client sends everything, you won't sigh. Much." Example code in `growxq-remotion/examples/claude-cowork`.

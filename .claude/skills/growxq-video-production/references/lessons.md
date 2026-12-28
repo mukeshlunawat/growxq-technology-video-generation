@@ -32,3 +32,20 @@
 - **[capture-authenticity]** A real screenshot of a fictional portal does not prove Claude operated it. If extension access is unavailable, label both panel and agent actions as illustration, change the voice from past-tense results to conditional language, and remove unmeasured click/time comparisons.
 - **[past project]** Captions-only plus code-generated music works for silent autoplay feeds, but add a voice and a hook test by default.
 - **[sub-agents]** Small-model children get interrupted when the app closes: keep scene files on disk and make renderers resumable. Cap asset-research runs (about 15 min). Do not run `pkill -f` with a pattern that matches your own command line.
+
+## From the Workflow Automation Part 3 builds (2026-12-23/24)
+- **[n8n capture]** n8n shows an "Editing in another tab" badge and a read-only striped canvas when another browser session held the workflow recently, or after an API update. Close other browsers, create the workflow fresh through the API, wait about 40 s, reload, then start recording.
+- **[n8n tooltips]** Hovering an expression field (`{{ $json... }}`) opens a large help tooltip. Point the cursor at the operator side of a condition instead.
+- **[n8n data table update]** The Update node lists every column as an empty field. Mark the other columns `removed: true` in the resource-mapper schema so only the column being written shows.
+- **[n8n node per branch]** For teaching, one branch per rule (If, Email, Record) reads better than one Code node that handles every case; a Set node ("Days to due") is clearer than code for one calculated field.
+- **[capture timing]** With CDP `Page.startScreencast`, time frames from `metadata.timestamp`, not arrival time; build an ffmpeg concat list with per-frame durations, then `fps=30`.
+- **[blur]** Inject a page script that sets `filter: blur(7px)` on any small element whose text or input value contains an email address; it covers inboxes, tables and node panels at once.
+- **[pace on screen]** Cap screen playback near 1.3x and pick the take window that fits the sentence, rather than speeding a long window; the owner wants it slow.
+- **[remote voice]** The Smallest key lives only on the owner's PC: the PC Claude Code session runs `make-vo.mjs`, then saves FLAC as base64 `.txt` files to OneDrive (binary uploads are blocked) with `vo-timing.json.txt`; decode and check them before use.
+
+- **[chapter bar]** Keep the chapter bar to about 8 short names; 14 chapters wrapped and slid under the logo (Part 3 v3, first render).
+- **[page loads]** Scan the take for near-blank frames (98% of pixels at the median) and freeze them to the first settled frame after the load with ffmpeg `freezeframes`; keeps timing, removes white flashes.
+- **[true peak]** AAC can push the true peak well over 0 dB after finish.mjs; re-limit the mix at 4x oversampling (alimiter limit 0.42, then +1.3 dB) and measure the encoded file, aiming for -14 LUFS and under -1 dBTP.
+- **[render]** Remotion `--concurrency` must not exceed the CPU count; a 9-minute film takes about 20 minutes on 4 cores, so check stills and footage before the full render.
+- **[hard cuts]** For screen tutorials set `pushFrames: 0` in buildFilm (film.tsx skips the push when 0) and pass `noEnter` to `<Screen>` (lib/screen.tsx), or every scene starts with the window fading and sliding in, which reads as a flash between steps. Use one camera view per scene (gen_shots computes it over the whole scene).
+- **[n8n email then mark]** After a Send Email node the input is only the SMTP receipt. In the next node, open the earlier If node in the input panel and drag the field: it writes `$('Reminder 1: ...').item.json.invoice`. Copy-paste plus renaming the pasted If node updates that reference in the pasted Mark node (tested on n8n 2.49).

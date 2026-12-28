@@ -1,0 +1,185 @@
+{
+ "s1": {
+  "total": 8.774,
+  "starts": [
+   0,
+   4.432,
+   6.529
+  ],
+  "lens": [
+   3.932,
+   1.596,
+   2.246
+  ],
+  "text": [
+   "Most AI will tell you how to do something, in neat little steps.",
+   "Then the clicking is left to you.",
+   "This one does the clicking itself."
+  ]
+ },
+ "s2": {
+  "total": 12.741,
+  "starts": [
+   0,
+   2.194,
+   9.392
+  ],
+  "lens": [
+   1.694,
+   6.698,
+   3.35
+  ],
+  "text": [
+   "It's called computer use.",
+   "Claude looks at your screen, moves the mouse and types, inside the apps that are already on your computer.",
+   "Excel, a PDF reader, your accounting software."
+  ]
+ },
+ "s3": {
+  "total": 12.582,
+  "starts": [
+   0,
+   7.241
+  ],
+  "lens": [
+   6.741,
+   5.341
+  ],
+  "text": [
+   "If Claude has a connector for the job, like your email or your Drive, it uses that first, because it's faster.",
+   "Computer use is for everything else, the desktop apps it can't reach any other way."
+  ]
+ },
+ "s4": {
+  "total": 15.594,
+  "starts": [
+   0,
+   5.725,
+   8.608,
+   10.911
+  ],
+  "lens": [
+   5.225,
+   2.383,
+   1.804,
+   4.683
+  ],
+  "text": [
+   "You'll find it in the Claude desktop app, on Mac and Windows, on the paid plans.",
+   "Open Settings and search for computer use.",
+   "Here it is, already switched on.",
+   "Claude checks with you before it opens each app, and you can press Stop at any point."
+  ]
+ },
+ "s5": {
+  "total": 16.711,
+  "starts": [
+   0,
+   2.825,
+   5.983,
+   13.709
+  ],
+  "lens": [
+   2.325,
+   2.658,
+   7.226,
+   3.002
+  ],
+  "text": [
+   "So here's my request, in plain words.",
+   "Open the Q3 expenses file in Excel.",
+   "Make a pivot table on a new sheet, with vendors down the side, months across, and the biggest vendor on top.",
+   "Claude asks if it can use Excel. I say yes."
+  ]
+ },
+ "s6": {
+  "total": 13.369,
+  "starts": [
+   0,
+   3.392,
+   9.397,
+   11.813
+  ],
+  "lens": [
+   2.892,
+   5.505,
+   2.016,
+   1.556
+  ],
+  "text": [
+   "Now watch the mouse. That isn't me.",
+   "Claude selects the data, inserts the pivot table and drags each field where I asked.",
+   "It's slower than I'd be, honestly.",
+   "But I'm not the one doing it."
+  ]
+ },
+ "s7": {
+  "total": 7.934,
+  "starts": [
+   0,
+   3.164
+  ],
+  "lens": [
+   2.664,
+   4.769
+  ],
+  "text": [
+   "Before I send this on, I check one number.",
+   "The pivot's grand total and the sheet's own total match, to the rupee."
+  ]
+ },
+ "s8": {
+  "total": 16.487,
+  "starts": [
+   0,
+   2.811,
+   13.823
+  ],
+  "lens": [
+   2.311,
+   10.512,
+   2.664
+  ],
+  "text": [
+   "A pivot table is just one job.",
+   "A tax team could have Claude copy figures from the accounting software into a computation sheet. A legal team could turn a list of hearing dates into a matter tracker.",
+   "If you can describe the clicks, Claude can try them."
+  ]
+ },
+ "s9": {
+  "total": 19.885,
+  "starts": [
+   0,
+   4.947,
+   7.956,
+   13.611
+  ],
+  "lens": [
+   4.447,
+   2.509,
+   5.155,
+   6.274
+  ],
+  "text": [
+   "It's slower than a connector, and your computer has to stay awake with the app open.",
+   "Claude can get things wrong, so check its work.",
+   "And keep it away from banking, government portals and client logins.",
+   "Anthropic itself advises against using it for financial accounts or legal documents."
+  ]
+ },
+ "s10": {
+  "total": 9.523,
+  "starts": [
+   0,
+   6.59
+  ],
+  "lens": [
+   5.99,
+   2.933
+  ],
+  "text": [
+   "So next time you're about to make forty clicks you could describe out loud, describe them to Claude instead.",
+   "Learn more with us at GrowXQ dot com."
+  ]
+ }
+}

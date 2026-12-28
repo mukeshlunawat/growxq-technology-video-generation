@@ -5,7 +5,7 @@ Write-Host "1/5 Checking tools (node 20+, ffmpeg, git-lfs)"
 foreach ($t in 'node','npm','ffmpeg','ffprobe','git') { if (-not (Get-Command $t -ErrorAction SilentlyContinue)) { Write-Warning "Missing: $t. Install it, then re-run." } }
 git lfs install | Out-Null; git lfs pull
 Write-Host "2/5 Installing the Remotion kit"
-Push-Location "$root\Tools and downloads\growxq-remotion"; npm install; Pop-Location
+Push-Location "$root\Tools and downloads\growxq-remotion"; npm install; node scripts/install-whisper.mjs; Pop-Location
 Write-Host "3/5 Installing video-shotcraft template packages"
 $sc = "$root\.claude\skills\video-shotcraft\template"; if (Test-Path "$sc\package.json") { Push-Location $sc; npm install; Pop-Location }
 Write-Host "4/5 Installing HyperFrames (telemetry off) and earshot sound-effect maker"

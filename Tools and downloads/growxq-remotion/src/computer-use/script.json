@@ -1,0 +1,120 @@
+{
+  "provider": "smallest",
+  "voice": "reva",
+  "model": "lightning_v3.1_pro",
+  "speed": 0.88,
+  "scenes": [
+    {
+      "gap": [
+        0.5,
+        0.5
+      ],
+      "sentences": [
+        "Most AI will tell you how to do something, in neat little steps.",
+        "Then the clicking is left to you.",
+        "This one does the clicking itself."
+      ]
+    },
+    {
+      "gap": [
+        0.5,
+        0.5
+      ],
+      "sentences": [
+        "It's called computer use.",
+        "Claude looks at your screen, moves the mouse and types, inside the apps that are already on your computer.",
+        "Excel, a PDF reader, your accounting software."
+      ]
+    },
+    {
+      "gap": [
+        0.5
+      ],
+      "sentences": [
+        "If Claude has a connector for the job, like your email or your Drive, it uses that first, because it's faster.",
+        "Computer use is for everything else, the desktop apps it can't reach any other way."
+      ]
+    },
+    {
+      "gap": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "sentences": [
+        "You'll find it in the Claude desktop app, on Mac and Windows, on the paid plans.",
+        "Open Settings and search for computer use.",
+        "Here it is, already switched on.",
+        "Claude checks with you before it opens each app, and you can press Stop at any point."
+      ]
+    },
+    {
+      "gap": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "sentences": [
+        "So here's my request, in plain words.",
+        "Open the Q3 expenses file in Excel.",
+        "Make a pivot table on a new sheet, with vendors down the side, months across, and the biggest vendor on top.",
+        "Claude asks if it can use Excel. I say yes."
+      ]
+    },
+    {
+      "gap": [
+        0.5,
+        0.5,
+        0.4
+      ],
+      "sentences": [
+        "Now watch the mouse. That isn't me.",
+        "Claude selects the data, inserts the pivot table and drags each field where I asked.",
+        "It's slower than I'd be, honestly.",
+        "But I'm not the one doing it."
+      ]
+    },
+    {
+      "gap": [
+        0.5
+      ],
+      "sentences": [
+        "Before I send this on, I check one number.",
+        "The pivot's grand total and the sheet's own total match, to the rupee."
+      ]
+    },
+    {
+      "gap": [
+        0.5,
+        0.5
+      ],
+      "sentences": [
+        "A pivot table is just one job.",
+        "A tax team could have Claude copy figures from the accounting software into a computation sheet. A legal team could turn a list of hearing dates into a matter tracker.",
+        "If you can describe the clicks, Claude can try them."
+      ]
+    },
+    {
+      "gap": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "sentences": [
+        "It's slower than a connector, and your computer has to stay awake with the app open.",
+        "Claude can get things wrong, so check its work.",
+        "And keep it away from banking, government portals and client logins.",
+        "Anthropic itself advises against using it for financial accounts or legal documents."
+      ]
+    },
+    {
+      "gap": [
+        0.6
+      ],
+      "sentences": [
+        "So next time you're about to make forty clicks you could describe out loud, describe them to Claude instead.",
+        "Learn more with us at GrowXQ dot com."
+      ]
+    }
+  ]
+}

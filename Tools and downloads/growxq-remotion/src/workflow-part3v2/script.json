@@ -1,0 +1,18 @@
+{
+  "provider": "smallest",
+  "voice": "reva",
+  "speed": 0.88,
+  "scenes": [
+    { "gap": [0.5], "sentences": ["This is Part 3 of our workflow automation series in n8n.", "If you're new here, watch Parts 1 and 2 first. They set up everything we use today."] },
+    { "gap": [0.4, 0.4, 0.4, 0.4], "sentences": ["Here's the problem.", "Every unpaid invoice needs three reminders: three days before it's due, on the due date, and seven days after.", "By hand, someone opens the tracker every morning, works out the dates, writes each email and notes it down.", "With forty open invoices, that's about thirty minutes a day, or ten hours a month.", "And one missed morning means a late payment."] },
+    { "gap": [0.4, 0.4, 0.4], "sentences": ["In this video, we'll automate it in n8n.", "Here's the finished workflow.", "Every morning it reads the tracker, works out how far each invoice is from its due date, and checks three reminder rules.", "When a rule matches, it emails the client and notes the date in the tracker."] },
+    { "gap": [0.4], "sentences": ["This is the tracker, filled with test data.", "Each row has a client, an amount, a due date and a status, plus one empty column for each reminder."] },
+    { "gap": [0.4, 0.4, 0.4, 0.3], "sentences": ["Now, node by node.", "First, the trigger. It runs the workflow every day at nine in the morning.", "Next, Read invoices pulls every row from the tracker.", "Then Days to due sets one new field: the due date minus today.", "Three means three days before, zero means today, and minus seven means a week late."] },
+    { "gap": [0.3, 0.4, 0.3], "sentences": ["Now the conditions for reminder one.", "Is the invoice unpaid? Is it three days to the due date? And is the reminder one column still empty?", "All three must be true.", "That last check stops the same email going out twice."] },
+    { "gap": [0.3, 0.4], "sentences": ["If they pass, Email reminder one sends the client a friendly heads-up.", "The invoice number, amount and due date fill in from the tracker.", "Then Record reminder one writes today's date into that column."] },
+    { "gap": [0.3, 0.4], "sentences": ["Reminder two is the same three nodes, built the same way.", "Only the check changes to zero days, with a due today message.", "Reminder three checks minus seven, and sends a firmer note."] },
+    { "gap": [0.5, 0.5], "sentences": ["Press Execute.", "Three emails reach our test inbox, one for each reminder, and the tracker fills in.", "Run it again the same day, and nothing is sent."] },
+    { "gap": [0.4, 0.4], "sentences": ["You don't have to start from a blank canvas.", "Describe your workflow to any AI and ask for an n8n JSON file.", "Paste it into n8n as a first draft, then check each node with test data."] },
+    { "gap": [0.5], "sentences": ["The JSON file for this workflow is in the description.", "More at GrowXQ dot com."] }
+  ]
+}

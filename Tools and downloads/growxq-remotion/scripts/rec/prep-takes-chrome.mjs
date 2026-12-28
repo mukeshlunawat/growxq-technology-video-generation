@@ -1,9 +1,10 @@
 // Sync each take's cursor log to its video (using the white flash), trim the lead-in, write trimmed mp4 + cursor json.
 import fs from 'node:fs';
 import path from 'node:path';
+import { REPO } from '../env.mjs';
 import { execFileSync, spawnSync } from 'node:child_process';
 
-const takes = 'D:/Onedrive/OneDrive - M2K/Documents/Growxq video edits/Raw footage/chrome-takes';
+const takes = path.join(REPO, '..', 'Raw footage', 'chrome-takes');
 const outDir = 'public-chrome/footage';
 fs.mkdirSync(outDir, { recursive: true });
 const only = process.argv.slice(2);

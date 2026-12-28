@@ -67,11 +67,11 @@ export function makeScreen(SHOTS: Record<string, Shot[]>, TRACK: Record<string, 
   };
 
   /** All shots of scene `id`, played back to back inside one rounded window (Capptivo look). `exit` (scene seconds) slides it away. */
-  const Screen: React.FC<{ id: string; from: number; to: number; exit?: number }> = ({ id, from, to, exit }) => {
+  const Screen: React.FC<{ id: string; from: number; to: number; exit?: number; noEnter?: boolean }> = ({ id, from, to, exit, noEnter }) => {
     const f = useCurrentFrame();
     const sec = f / FPS;
     if (sec < from || sec >= to + 0.6) return null;
-    const p = interpolate(sec, [from, from + 0.6], [0, 1], { ...clamp, easing: Easing.out(Easing.cubic) });
+    const p = noEnter ? 1 : interpolate(sec, [from, from + 0.6], [0, 1], { ...clamp, easing: Easing.out(Easing.cubic) });
     const q = exit === undefined ? 0 : interpolate(sec, [exit, exit + 0.6], [0, 1], { ...clamp, easing: Easing.inOut(Easing.cubic) });
     return (
       <div style={{ position: 'absolute', left: WIN.x, top: WIN.y + (1 - p) * 90 - q * 60, width: WIN.w, height: WIN.h, borderRadius: 26, overflow: 'hidden', background: '#1a1a1a', opacity: p * (1 - q), transform: `scale(${1 - 0.06 * q})`, border: '2px solid rgba(239,238,231,0.18)', boxShadow: '0 40px 90px rgba(0,0,0,0.55), 0 0 0 1px rgba(0,166,130,0.25)' }}>

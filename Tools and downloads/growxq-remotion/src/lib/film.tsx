@@ -42,8 +42,8 @@ export function buildFilm(cfg: FilmConfig) {
   const Page: React.FC<{ i: number }> = ({ i }) => {
     const f = useCurrentFrame();
     const ease = { ...clamp, easing: Easing.inOut(Easing.cubic) };
-    const inP = i === 0 ? 1 : interpolate(f, [0, PUSH], [0, 1], ease);
-    const outP = i === SCENES.length - 1 ? 0 : interpolate(f, [LEN[i], LEN[i] + PUSH], [0, 1], ease);
+    const inP = i === 0 || PUSH === 0 ? 1 : interpolate(f, [0, PUSH], [0, 1], ease);
+    const outP = i === SCENES.length - 1 || PUSH === 0 ? 0 : interpolate(f, [LEN[i], LEN[i] + PUSH], [0, 1], ease);
     const Scene = SCENES[i];
     const pre = Math.round(PRE[i] * FPS);
     return (

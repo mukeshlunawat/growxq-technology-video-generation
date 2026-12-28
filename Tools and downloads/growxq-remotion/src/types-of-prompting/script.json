@@ -1,0 +1,142 @@
+{
+  "provider": "smallest",
+  "voice": "reva",
+  "speed": 0.88,
+  "scenes": [
+    {
+      "gap": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "sentences": [
+        "You ask AI to label an expense, and it writes Transportation.",
+        "Your books say Conveyance.",
+        "A longer instruction won't fix that.",
+        "One example will."
+      ]
+    },
+    {
+      "gap": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "sentences": [
+        "Last time, we built one strong prompt from four parts.",
+        "Today, it's the different ways to ask.",
+        "A shot is just an example inside your prompt.",
+        "Zero shot means none.",
+        "One shot means one.",
+        "Few shot means several."
+      ]
+    },
+    {
+      "gap": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "sentences": [
+        "Zero shot is the instruction alone.",
+        "Label this expense: cab to the client's office, four hundred and twenty rupees.",
+        "That's fine for common tasks.",
+        "But where your firm has its own words, the AI guesses."
+      ]
+    },
+    {
+      "gap": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "sentences": [
+        "One shot adds a single example.",
+        "Auto to the GST office, three hundred and eighty rupees, Conveyance.",
+        "Now it copies your label.",
+        "The catch?",
+        "It might call a team lunch Conveyance too."
+      ]
+    },
+    {
+      "gap": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "sentences": [
+        "Few shot gives three to five different examples.",
+        "A cab is Conveyance.",
+        "A lawyer's bill is Professional fees.",
+        "A team lunch is Staff welfare.",
+        "Now the AI sees the pattern, and new lines come back in your categories."
+      ]
+    },
+    {
+      "gap": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "sentences": [
+        "Chain of thought is for sums.",
+        "An invoice of one lakh eighteen thousand rupees includes eighteen percent GST.",
+        "A rushed answer takes eighteen percent of the whole amount.",
+        "Ask it to work step by step, and you see the base of one lakh, then GST of eighteen thousand.",
+        "Newer models often do this on their own."
+      ]
+    },
+    {
+      "gap": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "sentences": [
+        "Prompt chaining is for big jobs.",
+        "For a reply to a tax notice, ask for a summary first.",
+        "Then a list of what it wants.",
+        "Then a draft.",
+        "Then a check of that draft against the notice.",
+        "You read each step, so a mistake can't travel through."
+      ]
+    },
+    {
+      "gap": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "sentences": [
+        "So, start with zero shot.",
+        "Wrong format?",
+        "Add an example.",
+        "A pattern to learn?",
+        "Give a few.",
+        "Numbers get step by step, and long jobs get a chain.",
+        "And build your examples from made-up data, never client details."
+      ]
+    },
+    {
+      "gap": [
+        0.5,
+        0.5
+      ],
+      "sentences": [
+        "Don't explain harder.",
+        "Show it.",
+        "Follow GrowXQ for the next lesson."
+      ]
+    }
+  ]
+}

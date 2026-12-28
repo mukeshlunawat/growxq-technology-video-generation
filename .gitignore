@@ -8,6 +8,7 @@ out/
 **/public-*/vo/parts/
 **/public-*/footage/
 Tools and downloads/earshot/.venv/
+Tools and downloads/growxq-remotion/bin/
 Final files/*/Parts/*
 !Final files/*/Parts/.gitkeep
 Raw footage/**
@@ -16,3 +17,12 @@ Raw footage/**
 
 Reference/*.mp4
 Final files/**/*.mp4
+
+# voice files and recordings are never committed (the repo is public)
+**/public*/vo/**/*.wav
+**/public*/vo/**/*.flac
+**/public*/vo/**/*.mp3
+**/scratch/
+*.mkv
+__pycache__/
+**/vo-b64/

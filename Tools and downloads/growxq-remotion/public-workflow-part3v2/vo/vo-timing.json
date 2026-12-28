@@ -1,0 +1,209 @@
+{
+ "s1": {
+  "total": 10.533,
+  "starts": [
+   0,
+   4.846
+  ],
+  "lens": [
+   4.346,
+   5.687
+  ],
+  "text": [
+   "This is Part 3 of our workflow automation series in n8n.",
+   "If you're new here, watch Parts 1 and 2 first. They set up everything we use today."
+  ]
+ },
+ "s2": {
+  "total": 26.092,
+  "starts": [
+   0,
+   1.415,
+   9.29,
+   17.054,
+   23.067
+  ],
+  "lens": [
+   1.015,
+   7.475,
+   7.364,
+   5.613,
+   3.025
+  ],
+  "text": [
+   "Here's the problem.",
+   "Every unpaid invoice needs three reminders: three days before it's due, on the due date, and seven days after.",
+   "By hand, someone opens the tracker every morning, works out the dates, writes each email and notes it down.",
+   "With forty open invoices, that's about thirty minutes a day, or ten hours a month.",
+   "And one missed morning means a late payment."
+  ]
+ },
+ "s3": {
+  "total": 19.287,
+  "starts": [
+   0,
+   3.589,
+   5.689,
+   14.265
+  ],
+  "lens": [
+   3.189,
+   1.7,
+   8.176,
+   5.022
+  ],
+  "text": [
+   "In this video, we'll automate it in n8n.",
+   "Here's the finished workflow.",
+   "Every morning it reads the tracker, works out how far each invoice is from its due date, and checks three reminder rules.",
+   "When a rule matches, it emails the client and notes the date in the tracker."
+  ]
+ },
+ "s4": {
+  "total": 10.558,
+  "starts": [
+   0,
+   3.439
+  ],
+  "lens": [
+   3.039,
+   7.119
+  ],
+  "text": [
+   "This is the tracker, filled with test data.",
+   "Each row has a client, an amount, a due date and a status, plus one empty column for each reminder."
+  ]
+ },
+ "s5": {
+  "total": 22.85,
+  "starts": [
+   0,
+   2.386,
+   7.733,
+   12.151,
+   17.357
+  ],
+  "lens": [
+   1.986,
+   4.947,
+   4.017,
+   4.906,
+   5.493
+  ],
+  "text": [
+   "Now, node by node.",
+   "First, the trigger. It runs the workflow every day at nine in the morning.",
+   "Next, Read invoices pulls every row from the tracker.",
+   "Then Days to due sets one new field: the due date minus today.",
+   "Three means three days before, zero means today, and minus seven means a week late."
+  ]
+ },
+ "s6": {
+  "total": 14.748,
+  "starts": [
+   0,
+   2.411,
+   9.282,
+   11.016
+  ],
+  "lens": [
+   2.111,
+   6.471,
+   1.435,
+   3.732
+  ],
+  "text": [
+   "Now the conditions for reminder one.",
+   "Is the invoice unpaid? Is it three days to the due date? And is the reminder one column still empty?",
+   "All three must be true.",
+   "That last check stops the same email going out twice."
+  ]
+ },
+ "s7": {
+  "total": 13.901,
+  "starts": [
+   0,
+   5.64,
+   10.21
+  ],
+  "lens": [
+   5.34,
+   4.169,
+   3.691
+  ],
+  "text": [
+   "If they pass, Email reminder one sends the client a friendly heads-up.",
+   "The invoice number, amount and due date fill in from the tracker.",
+   "Then Record reminder one writes today's date into that column."
+  ]
+ },
+ "s8": {
+  "total": 12.326,
+  "starts": [
+   0,
+   3.986,
+   8.064
+  ],
+  "lens": [
+   3.686,
+   3.678,
+   4.262
+  ],
+  "text": [
+   "Reminder two is the same three nodes, built the same way.",
+   "Only the check changes to zero days, with a due today message.",
+   "Reminder three checks minus seven, and sends a firmer note."
+  ]
+ },
+ "s9": {
+  "total": 9.924,
+  "starts": [
+   0,
+   1.404,
+   6.943
+  ],
+  "lens": [
+   0.904,
+   5.039,
+   2.981
+  ],
+  "text": [
+   "Press Execute.",
+   "Three emails reach our test inbox, one for each reminder, and the tracker fills in.",
+   "Run it again the same day, and nothing is sent."
+  ]
+ },
+ "s10": {
+  "total": 14.221,
+  "starts": [
+   0,
+   3.164,
+   8.451
+  ],
+  "lens": [
+   2.764,
+   4.887,
+   5.77
+  ],
+  "text": [
+   "You don't have to start from a blank canvas.",
+   "Describe your workflow to any AI and ask for an n8n JSON file.",
+   "Paste it into n8n as a first draft, then check each node with test data."
+  ]
+ },
+ "s11": {
+  "total": 6.199,
+  "starts": [
+   0,
+   4.396
+  ],
+  "lens": [
+   3.896,
+   1.803
+  ],
+  "text": [
+   "The JSON file for this workflow is in the description.",
+   "More at GrowXQ dot com."
+  ]
+ }
+}

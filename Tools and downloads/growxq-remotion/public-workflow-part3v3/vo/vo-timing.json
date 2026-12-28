@@ -1,0 +1,476 @@
+{
+ "s1": {
+  "total": 16.673,
+  "starts": [
+   0,
+   3.23,
+   6.966
+  ],
+  "lens": [
+   2.83,
+   3.336,
+   9.707
+  ],
+  "text": [
+   "This is Part 3 of our workflow automation series.",
+   "If you're new here, watch Parts 1 and 2 first.",
+   "Today we use n8n, a free tool where you join small steps together, so the computer does a job for you. Each step is called a node."
+  ]
+ },
+ "s2": {
+  "total": 29.327,
+  "starts": [
+   0,
+   1.185,
+   12.73,
+   20.835,
+   26.492
+  ],
+  "lens": [
+   0.785,
+   11.145,
+   7.705,
+   5.257,
+   2.835
+  ],
+  "text": [
+   "Here's the job.",
+   "A business sends invoices, and every unpaid invoice needs three reminder emails: three days before it's due, on the due date, and seven days after.",
+   "By hand, someone opens the tracker every morning, checks each due date, writes each email and notes it down.",
+   "With forty open invoices, that's about thirty minutes a day, or ten hours a month.",
+   "And one missed morning means a late payment."
+  ]
+ },
+ "s3": {
+  "total": 18.692,
+  "starts": [
+   0,
+   4.249,
+   12.267
+  ],
+  "lens": [
+   3.849,
+   7.618,
+   6.425
+  ],
+  "text": [
+   "This is our tracker inside n8n, filled with test data.",
+   "Each row is one invoice: the client, their email, the amount, the due date, and whether it's paid.",
+   "The last three columns start empty. When a reminder goes out, we'll write the word sent there."
+  ]
+ },
+ "s4": {
+  "total": 24.372,
+  "starts": [
+   0,
+   2.244,
+   12.236,
+   17.064,
+   21.202
+  ],
+  "lens": [
+   1.844,
+   9.593,
+   4.427,
+   3.738,
+   3.17
+  ],
+  "text": [
+   "Here's the plan in plain words.",
+   "Every morning, read the tracker, work out how many days each invoice has until it's due, check the rules, mark the tracker, and send the email.",
+   "We'll build it one step at a time, and test each step as we go.",
+   "Click Create workflow. This empty canvas is where the steps go.",
+   "First, give it a name: Invoice reminders."
+  ]
+ },
+ "s5": {
+  "total": 17.378,
+  "starts": [
+   0,
+   5.344,
+   9.907,
+   14.67
+  ],
+  "lens": [
+   4.944,
+   4.163,
+   4.363,
+   2.708
+  ],
+  "text": [
+   "Every workflow starts with a trigger. It decides when the workflow runs.",
+   "Click Add first step, search for schedule, and pick Schedule Trigger.",
+   "We want it once a day, so the interval stays at days, one day apart.",
+   "Then set the hour to nine in the morning."
+  ]
+ },
+ "s6": {
+  "total": 9.018,
+  "starts": [
+   0,
+   3.26
+  ],
+  "lens": [
+   2.86,
+   5.757
+  ],
+  "text": [
+   "Now let's test it. Click Execute step.",
+   "The output shows the moment it ran. That's all a trigger does. It starts everything after it."
+  ]
+ },
+ "s7": {
+  "total": 19.42,
+  "starts": [
+   0,
+   4.068,
+   9.666,
+   15.26
+  ],
+  "lens": [
+   3.668,
+   5.198,
+   5.194,
+   4.161
+  ],
+  "text": [
+   "Next, the workflow needs the invoices.",
+   "Close this panel, click the plus, search for data table, and choose Get rows.",
+   "Pick the Invoice tracker, and turn on Return All, so we get every row.",
+   "We'll rename this step Read invoices, so it's easy to follow."
+  ]
+ },
+ "s8": {
+  "total": 6.495,
+  "starts": [
+   0,
+   1.646
+  ],
+  "lens": [
+   1.246,
+   4.849
+  ],
+  "text": [
+   "Click Execute step.",
+   "All five invoices come through, one row each, just like the tracker."
+  ]
+ },
+ "s9": {
+  "total": 10.113,
+  "starts": [
+   0,
+   5.222
+  ],
+  "lens": [
+   4.822,
+   4.891
+  ],
+  "text": [
+   "Now the important question: how many days is each invoice from its due date?",
+   "Click the plus, search for date, pick Date and Time, and choose Get Time Between Dates."
+  ]
+ },
+ "s10": {
+  "total": 26.343,
+  "starts": [
+   0,
+   6.039,
+   8.983,
+   12.75,
+   17.415,
+   24.312
+  ],
+  "lens": [
+   5.639,
+   2.544,
+   3.367,
+   4.265,
+   6.498,
+   2.03
+  ],
+  "text": [
+   "On the left, you can see the data from the last step. You can drag any of it into a box.",
+   "For the end date, drag in due date.",
+   "For the start date, open Variables, and drag in today.",
+   "The unit stays as days. We'll call the result days to due.",
+   "Under options, turn on Include Input Fields, so the invoice details stay with it.",
+   "And rename the step Days to due."
+  ]
+ },
+ "s11": {
+  "total": 11.566,
+  "starts": [
+   0,
+   1.646,
+   5.379
+  ],
+  "lens": [
+   1.246,
+   3.333,
+   6.187
+  ],
+  "text": [
+   "Click Execute step.",
+   "Every invoice now has a days to due number.",
+   "Three means it's due in three days. Zero means it's due today. Minus seven means it's a week late."
+  ]
+ },
+ "s12": {
+  "total": 31.324,
+  "starts": [
+   0,
+   2.282,
+   8.751,
+   13.961,
+   17.643,
+   22.528,
+   28.703
+  ],
+  "lens": [
+   1.882,
+   6.069,
+   4.81,
+   3.283,
+   4.485,
+   5.775,
+   2.621
+  ],
+  "text": [
+   "Now the rules for reminder one.",
+   "Add an If step. It checks a rule and splits the invoices into two groups: true and false.",
+   "Rule one: drag in status, keep is equal to, and type unpaid.",
+   "Click Add condition. Drag in days, and type three.",
+   "Add one more. Drag in reminder one, and choose is empty.",
+   "All three must be true. The last rule makes sure we never send the same reminder twice.",
+   "We'll name it Reminder 1, three days before."
+  ]
+ },
+ "s13": {
+  "total": 13.302,
+  "starts": [
+   0,
+   1.646,
+   8.106
+  ],
+  "lens": [
+   1.246,
+   6.06,
+   5.196
+  ],
+  "text": [
+   "Click Execute step.",
+   "Only one invoice passes: INV 101. It's unpaid, and due in three days.",
+   "The other four go to false. One is already paid, and the rest aren't three days away."
+  ]
+ },
+ "s14": {
+  "total": 34.735,
+  "starts": [
+   0,
+   3.955,
+   9.197,
+   13.294,
+   18.365,
+   23.88,
+   28.347
+  ],
+  "lens": [
+   3.555,
+   4.842,
+   3.696,
+   4.671,
+   5.115,
+   4.067,
+   6.388
+  ],
+  "text": [
+   "When an invoice passes, we first note it in the tracker.",
+   "From the true side, add a data table step, and choose Update rows.",
+   "Pick the tracker. Under conditions, choose the invoice column.",
+   "Then drag in the invoice number from the left, so we update the right row.",
+   "Remove all the columns, add reminder one, and type sent.",
+   "Rename it Mark reminder 1, and click Execute step.",
+   "Reminder one for INV 101 now says sent."
+  ]
+ },
+ "s15": {
+  "total": 33.021,
+  "starts": [
+   0,
+   4.866,
+   9.779,
+   13.505,
+   17.912,
+   28.426
+  ],
+  "lens": [
+   4.466,
+   4.513,
+   3.326,
+   4.007,
+   10.114,
+   4.595
+  ],
+  "text": [
+   "Now the email itself. Click the plus, and add Send an Email.",
+   "Your email account goes here. In this demo, it's a test inbox.",
+   "Type the from address, and drag the client's email into To.",
+   "For the subject, type a short line, and drag in the invoice number.",
+   "Switch the format to text, and write the message. Drag in the client name, invoice number, amount and due date, so every email fills in by itself.",
+   "We'll also switch off the n8n footer, and name it Email reminder 1."
+  ]
+ },
+ "s16": {
+  "total": 7.089,
+  "starts": [
+   0,
+   1.646
+  ],
+  "lens": [
+   1.246,
+   5.443
+  ],
+  "text": [
+   "Click Execute step.",
+   "The email goes out. And here it is in our test inbox, filled in for Aarav Engineering."
+  ]
+ },
+ "s17": {
+  "total": 14.052,
+  "starts": [
+   0,
+   5.964,
+   9.453
+  ],
+  "lens": [
+   5.564,
+   3.089,
+   4.599
+  ],
+  "text": [
+   "Reminders two and three follow the same pattern, so we'll copy these three steps and change a few things.",
+   "Select the three steps, copy them, and paste.",
+   "Then drag a line from Days to due to the new If step, to connect it."
+  ]
+ },
+ "s18": {
+  "total": 21.549,
+  "starts": [
+   0,
+   6.13,
+   9.657,
+   13.815,
+   17.307
+  ],
+  "lens": [
+   5.73,
+   3.127,
+   3.758,
+   3.092,
+   4.242
+  ],
+  "text": [
+   "In the If step, change three days to zero, and the empty check to reminder two.",
+   "In the mark step, swap reminder one for reminder two.",
+   "In the email, change the subject to payment due today.",
+   "Rename the three steps, and test them one by one.",
+   "INV 102 is due today, so it's marked and emailed."
+  ]
+ },
+ "s19": {
+  "total": 12.475,
+  "starts": [
+   0,
+   7.658
+  ],
+  "lens": [
+   7.258,
+   4.817
+  ],
+  "text": [
+   "Reminder three is the same again: minus seven days, the reminder three column, and a firmer subject.",
+   "Test it, and INV 103, a week late, gets its reminder."
+  ]
+ },
+ "s20": {
+  "total": 20.135,
+  "starts": [
+   0,
+   4.146,
+   9.036,
+   13.286,
+   17.053
+  ],
+  "lens": [
+   3.746,
+   4.49,
+   3.849,
+   3.367,
+   3.082
+  ],
+  "text": [
+   "Click Tidy up to line everything up. That's the full workflow.",
+   "To watch it run from the start, I've cleared the test marks and the test emails.",
+   "Click Execute workflow. Each step lights up in turn.",
+   "Three emails arrive, one for each reminder.",
+   "And the tracker shows sent in the right columns."
+  ]
+ },
+ "s21": {
+  "total": 5.907,
+  "starts": [
+   0
+  ],
+  "lens": [
+   5.907
+  ],
+  "text": [
+   "Run it again the same day, and nothing is sent, because every reminder is already marked."
+  ]
+ },
+ "s22": {
+  "total": 5.51,
+  "starts": [
+   0
+  ],
+  "lens": [
+   5.51
+  ],
+  "text": [
+   "Last step. Click Publish, and the workflow runs by itself every morning at nine."
+  ]
+ },
+ "s23": {
+  "total": 15.26,
+  "starts": [
+   0,
+   3.015,
+   9.403
+  ],
+  "lens": [
+   2.615,
+   5.988,
+   5.858
+  ],
+  "text": [
+   "You don't have to start from a blank canvas.",
+   "Describe your workflow to any AI and ask for an n8n JSON file.",
+   "Paste it into n8n as a first draft, then test each step, just like we did."
+  ]
+ },
+ "s24": {
+  "total": 5.324,
+  "starts": [
+   0,
+   3.347
+  ],
+  "lens": [
+   2.947,
+   1.977
+  ],
+  "text": [
+   "The JSON file for this workflow is in the description.",
+   "More at GrowXQ dot com."
+  ]
+ }
+}

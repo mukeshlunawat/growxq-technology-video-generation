@@ -1,0 +1,218 @@
+{
+ "s1": {
+  "total": 10.877,
+  "starts": [
+   0,
+   5.073,
+   7.216,
+   9.842
+  ],
+  "lens": [
+   4.573,
+   1.644,
+   2.125,
+   1.035
+  ],
+  "text": [
+   "You ask AI to label an expense, and it writes Transportation.",
+   "Your books say Conveyance.",
+   "A longer instruction won't fix that.",
+   "One example will."
+  ]
+ },
+ "s2": {
+  "total": 16.569,
+  "starts": [
+   0,
+   4.506,
+   7.305,
+   10.982,
+   12.906,
+   15.157
+  ],
+  "lens": [
+   4.006,
+   2.299,
+   3.177,
+   1.424,
+   1.751,
+   1.412
+  ],
+  "text": [
+   "Last time, we built one strong prompt from four parts.",
+   "Today, it's the different ways to ask.",
+   "A shot is just an example inside your prompt.",
+   "Zero shot means none.",
+   "One shot means one.",
+   "Few shot means several."
+  ]
+ },
+ "s3": {
+  "total": 14.534,
+  "starts": [
+   0,
+   3.011,
+   8.606,
+   10.625
+  ],
+  "lens": [
+   2.511,
+   5.096,
+   1.519,
+   3.908
+  ],
+  "text": [
+   "Zero shot is the instruction alone.",
+   "Label this expense: cab to the client's office, four hundred and twenty rupees.",
+   "That's fine for common tasks.",
+   "But where your firm has its own words, the AI guesses."
+  ]
+ },
+ "s4": {
+  "total": 13.419,
+  "starts": [
+   0,
+   2.766,
+   7.891,
+   10.039,
+   11.208
+  ],
+  "lens": [
+   2.266,
+   4.626,
+   1.648,
+   0.669,
+   2.211
+  ],
+  "text": [
+   "One shot adds a single example.",
+   "Auto to the GST office, three hundred and eighty rupees, Conveyance.",
+   "Now it copies your label.",
+   "The catch?",
+   "It might call a team lunch Conveyance too."
+  ]
+ },
+ "s5": {
+  "total": 15.23,
+  "starts": [
+   0,
+   3.437,
+   5.404,
+   8.198,
+   10.45
+  ],
+  "lens": [
+   2.937,
+   1.467,
+   2.294,
+   1.752,
+   4.78
+  ],
+  "text": [
+   "Few shot gives three to five different examples.",
+   "A cab is Conveyance.",
+   "A lawyer's bill is Professional fees.",
+   "A team lunch is Staff welfare.",
+   "Now the AI sees the pattern, and new lines come back in your categories."
+  ]
+ },
+ "s6": {
+  "total": 23.252,
+  "starts": [
+   0,
+   2.855,
+   9.166,
+   13.13,
+   20.588
+  ],
+  "lens": [
+   2.355,
+   5.811,
+   3.464,
+   6.958,
+   2.664
+  ],
+  "text": [
+   "Chain of thought is for sums.",
+   "An invoice of one lakh eighteen thousand rupees includes eighteen percent GST.",
+   "A rushed answer takes eighteen percent of the whole amount.",
+   "Ask it to work step by step, and you see the base of one lakh, then GST of eighteen thousand.",
+   "Newer models often do this on their own."
+  ]
+ },
+ "s7": {
+  "total": 17.242,
+  "starts": [
+   0,
+   2.468,
+   6.614,
+   8.663,
+   10.156,
+   13.453
+  ],
+  "lens": [
+   1.968,
+   3.646,
+   1.548,
+   0.994,
+   2.797,
+   3.788
+  ],
+  "text": [
+   "Prompt chaining is for big jobs.",
+   "For a reply to a tax notice, ask for a summary first.",
+   "Then a list of what it wants.",
+   "Then a draft.",
+   "Then a check of that draft against the notice.",
+   "You read each step, so a mistake can't travel through."
+  ]
+ },
+ "s8": {
+  "total": 17.122,
+  "starts": [
+   0,
+   2.962,
+   4.416,
+   5.912,
+   7.377,
+   8.468,
+   12.725
+  ],
+  "lens": [
+   2.462,
+   0.954,
+   0.996,
+   0.965,
+   0.59,
+   3.758,
+   4.396
+  ],
+  "text": [
+   "So, start with zero shot.",
+   "Wrong format?",
+   "Add an example.",
+   "A pattern to learn?",
+   "Give a few.",
+   "Numbers get step by step, and long jobs get a chain.",
+   "And build your examples from made-up data, never client details."
+  ]
+ },
+ "s9": {
+  "total": 5.053,
+  "starts": [
+   0,
+   1.626,
+   2.689
+  ],
+  "lens": [
+   1.126,
+   0.563,
+   2.364
+  ],
+  "text": [
+   "Don't explain harder.",
+   "Show it.",
+   "Follow GrowXQ for the next lesson."
+  ]
+ }
+}

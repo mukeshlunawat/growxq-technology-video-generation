@@ -1,0 +1,16 @@
+{
+  "provider": "smallest",
+  "voice": "reva",
+  "speed": 0.88,
+  "scenes": [
+    { "gap": [0.5], "sentences": ["Every unpaid invoice has three moments when someone should chase it.", "Today, nobody has to remember them."] },
+    { "gap": [0.4, 0.5], "sentences": ["Here's our tracker, filled with test data.", "Each row has a client, an amount, a due date and a status, plus three empty columns: reminder one, two and three.", "The workflow reads this table, and writes back to it."] },
+    { "gap": [0.4, 0.3, 0.3, 0.5], "sentences": ["Three rules.", "Three days before the due date, a friendly heads-up.", "On the due date, a reminder.", "Seven days after, a firmer note.", "And a quotation with no reply for three days goes to our own team, not the client."] },
+    { "gap": [0.4, 0.4], "sentences": ["The trigger runs once a day.", "The next node reads every row of the tracker.", "Then one small step works out how many days each invoice is from its due date."] },
+    { "gap": [0.3, 0.3, 0.4, 0.4, 0.3], "sentences": ["Now the If.", "Is it unpaid? Is today a reminder day?", "And is that reminder's column still empty?", "Only rows that pass all three go on.", "That last check is the Record from Part 1.", "It stops the same email going out twice."] },
+    { "gap": [0.4, 0.6], "sentences": ["For each row that passes, send the email, then write today's date into that reminder's column.", "Press Execute.", "Two invoice reminders go out to our test inbox, and the tracker fills in."] },
+    { "gap": [0.4, 0.5], "sentences": ["Run it again the same day.", "Nothing is sent, because the tracker shows it's already done.", "Mark an invoice paid, and it drops out for good."] },
+    { "gap": [0.4, 0.4], "sentences": ["Quotations work the same way.", "Pending for more than three days?", "One email to the team, so someone picks up the phone."] },
+    { "gap": [0.5, 0.5], "sentences": ["That's the whole series: a trigger, your data, a rule, an action, and a record.", "Pick one job you chase by hand every week, and build it with test data first.", "More at GrowXQ dot com."] }
+  ]
+}

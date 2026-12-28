@@ -1,0 +1,7 @@
+{
+  "title": "GrowXQ - Workflow Automation Part 3",
+  "theme": "light",
+  "pre": [0.2, 0.4, 0.4, 0.4, 0.4, 0.4, 0.4, 0.4, 0.4, 0.4, 0.4],
+  "tail": [0.7, 0.8, 0.7, 0.7, 0.7, 0.7, 0.7, 0.7, 0.8, 0.8, 3.6],
+  "chapters": { "names": ["Part 3", "Problem", "Workflow", "Tracker", "Nodes", "Reminder 1", "Send", "2 and 3", "Run", "AI draft", "JSON"], "map": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10] }
+}

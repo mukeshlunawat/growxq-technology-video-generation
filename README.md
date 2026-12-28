@@ -73,4 +73,4 @@ node scripts/qa/report.mjs final.mp4 outDir      # contact sheet and measured re
 Send comments to the admin. Claude updates the matching skill under `.claude/skills/growxq-*`, adds the note to `references/feedback-log.md`, commits and pushes. Finished films are added to `references/video-history.md`.
 
 ## 7. Known gaps
-Not yet tested on a fresh machine: `setup.ps1`, real voice generation with keys, the screen recorder, and prep/bake on a new take. Output quality also depends on the teammate's PC, Chrome and takes. Earlier films are in `Final files/` as the working examples.
+Not yet tested on a fresh machine: `setup.ps1`, real voice generation with keys, the screen recorder, and prep/bake on a new take. Output quality also depends on the teammate's PC, Chrome and takes. Earlier films are in `Final files/` as the working examples. The newest full example is `Tools and downloads/growxq-remotion/examples/claude-cowork`.

@@ -1,0 +1,176 @@
+{
+ "s1": {
+  "total": 7.086,
+  "starts": [
+   0,
+   4.51
+  ],
+  "lens": [
+   4.01,
+   2.576
+  ],
+  "text": [
+   "Every unpaid invoice has three moments when someone should chase it.",
+   "Today, nobody has to remember them."
+  ]
+ },
+ "s2": {
+  "total": 14.885,
+  "starts": [
+   0,
+   2.914,
+   11.721
+  ],
+  "lens": [
+   2.514,
+   8.307,
+   3.164
+  ],
+  "text": [
+   "Here's our tracker, filled with test data.",
+   "Each row has a client, an amount, a due date and a status, plus three empty columns: reminder one, two and three.",
+   "The workflow reads this table, and writes back to it."
+  ]
+ },
+ "s3": {
+  "total": 14.643,
+  "starts": [
+   0,
+   1.132,
+   4.433,
+   6.438,
+   9.448
+  ],
+  "lens": [
+   0.732,
+   3.001,
+   1.705,
+   2.51,
+   5.195
+  ],
+  "text": [
+   "Three rules.",
+   "Three days before the due date, a friendly heads-up.",
+   "On the due date, a reminder.",
+   "Seven days after, a firmer note.",
+   "And a quotation with no reply for three days goes to our own team, not the client."
+  ]
+ },
+ "s4": {
+  "total": 11.232,
+  "starts": [
+   0,
+   2.029,
+   5.765
+  ],
+  "lens": [
+   1.629,
+   3.337,
+   5.467
+  ],
+  "text": [
+   "The trigger runs once a day.",
+   "The next node reads every row of the tracker.",
+   "Then one small step works out how many days each invoice is from its due date."
+  ]
+ },
+ "s5": {
+  "total": 16.941,
+  "starts": [
+   0,
+   1.732,
+   4.61,
+   7.439,
+   10.203,
+   13.635
+  ],
+  "lens": [
+   1.432,
+   2.578,
+   2.429,
+   2.364,
+   3.133,
+   3.306
+  ],
+  "text": [
+   "Now the If.",
+   "Is it unpaid? Is today a reminder day?",
+   "And is that reminder's column still empty?",
+   "Only rows that pass all three go on.",
+   "That last check is the Record from Part 1.",
+   "It stops the same email going out twice."
+  ]
+ },
+ "s6": {
+  "total": 12.329,
+  "starts": [
+   0,
+   6.452,
+   7.948
+  ],
+  "lens": [
+   6.052,
+   0.896,
+   4.38
+  ],
+  "text": [
+   "For each row that passes, send the email, then write today's date into that reminder's column.",
+   "Press Execute.",
+   "Two invoice reminders go out to our test inbox, and the tracker fills in."
+  ]
+ },
+ "s7": {
+  "total": 8.954,
+  "starts": [
+   0,
+   2.001,
+   6.199
+  ],
+  "lens": [
+   1.601,
+   3.698,
+   2.755
+  ],
+  "text": [
+   "Run it again the same day.",
+   "Nothing is sent, because the tracker shows it's already done.",
+   "Mark an invoice paid, and it drops out for good."
+  ]
+ },
+ "s8": {
+  "total": 7.141,
+  "starts": [
+   0,
+   2.219,
+   4.039
+  ],
+  "lens": [
+   1.819,
+   1.42,
+   3.102
+  ],
+  "text": [
+   "Quotations work the same way.",
+   "Pending for more than three days?",
+   "One email to the team, so someone picks up the phone."
+  ]
+ },
+ "s9": {
+  "total": 13.431,
+  "starts": [
+   0,
+   6.534,
+   11.73
+  ],
+  "lens": [
+   6.034,
+   4.696,
+   1.7
+  ],
+  "text": [
+   "That's the whole series: a trigger, your data, a rule, an action, and a record.",
+   "Pick one job you chase by hand every week, and build it with test data first.",
+   "More at GrowXQ dot com."
+  ]
+ }
+}

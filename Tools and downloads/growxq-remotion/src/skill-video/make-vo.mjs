@@ -1,7 +1,6 @@
 import fs from 'node:fs';
-const env = fs.readFileSync('C:/Users/Roshan/.growxq/.env', 'utf8');
-const key = env.match(/^\s*SARVAM_API_KEY\s*=\s*["']?([^"'\r\n]+)/m)?.[1]?.trim();
-if (!key) throw new Error('SARVAM_API_KEY not found');
+import { loadKey } from '../../scripts/env.mjs';
+const key = loadKey('SARVAM_API_KEY');
 
 // Spoken text. "SKILL.md" is written the way it should be said.
 export const lines = [
