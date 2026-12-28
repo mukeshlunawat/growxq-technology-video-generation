@@ -12,6 +12,12 @@ if [ "$cloud" = 1 ] && ! command -v ffmpeg >/dev/null 2>&1 && command -v apt-get
 fi
 
 echo "1/5 Checking tools (node 20+, ffmpeg, git-lfs)"
+# Without Apple's Command Line Tools, macOS still has git, make and python3 stubs that only fail when run.
+if [ "$(uname -s)" = Darwin ] && ! xcode-select -p >/dev/null 2>&1; then
+  echo "ERROR: Apple Command Line Tools are missing (git, make and python3 need them)."
+  echo "Run: xcode-select --install   Click Install, wait for it to finish, then re-run: bash setup.sh"
+  exit 1
+fi
 for t in node npm ffmpeg ffprobe git git-lfs; do
   command -v "$t" >/dev/null 2>&1 || echo "WARNING: missing $t. Install it (macOS: brew install ${t/ffprobe/ffmpeg}), then re-run."
 done
@@ -19,7 +25,9 @@ if command -v node >/dev/null 2>&1; then
   major="$(node -p 'process.versions.node.split(".")[0]')"
   [ "$major" -ge 20 ] || echo "WARNING: Node $major found; Node 20+ is needed."
 fi
-if command -v git-lfs >/dev/null 2>&1; then git lfs install >/dev/null; git -C "$root" lfs pull; fi
+if ! git -C "$root" rev-parse --git-dir >/dev/null 2>&1; then
+  echo "WARNING: this folder is not a git clone (ZIP download?), so large files cannot be pulled. Clone the repo to get them."
+elif command -v git-lfs >/dev/null 2>&1; then git lfs install >/dev/null; git -C "$root" lfs pull; fi
 
 echo "2/5 Installing the Remotion kit"
 (cd "$root/tools/growxq-remotion" && npm install && node scripts/install-whisper.mjs)
@@ -43,9 +51,12 @@ if [ ! -f "$es/pyproject.toml" ]; then
   (cd "$tmp" && find . -mindepth 1 -maxdepth 1 ! -name .git -exec cp -R {} "$es/" \;)
   rm -rf "$tmp"
 fi
-py="$(command -v python3 || command -v python || true)"
-if [ -n "$py" ]; then "$py" -m venv "$es/.venv" && "$es/.venv/bin/pip" install -q "$es"
-else echo "WARNING: Python missing: earshot skipped (the kit already ships 5 ready sound effects)."; fi
+py=""   # earshot needs Python 3.10+; macOS ships 3.9
+for c in python3 python3.14 python3.13 python3.12 python3.11 python3.10 python; do
+  if "$c" -c 'import sys; sys.exit(sys.version_info < (3, 10))' >/dev/null 2>&1; then py="$c"; break; fi
+done
+if [ -n "$py" ]; then "$py" -m venv --clear "$es/.venv" && "$es/.venv/bin/pip" install -q "$es"
+else echo "WARNING: Python 3.10+ missing: earshot skipped (the kit already ships 5 ready sound effects)."; fi
 
 echo "5/5 API keys"
 env_file="$root/.env"   # git-ignored; never committed
