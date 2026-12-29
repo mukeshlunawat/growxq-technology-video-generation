@@ -16,7 +16,7 @@ Measure and report:
 2. **Voice pace per scene**: words / speaking seconds from `vo-timing.json`; target 155-165 wpm. Flag each scene outside.
 3. **Mid-sentence breaks**: run `silencedetect=noise=-40dB:d=0.3` on each scene's voice and map the silences to `starts`/`lens`. A silence inside a sentence is an abrupt stop (blocking). Gaps between sentences over 1.8 s are lag risk.
 4. **Music**: about 24 dB under the voice (compare short-term loudness in voiced and unvoiced stretches); present all the way through and under the end card (last 5 s not silent); a new track for this video (its seed, BPM, key in the production log differ from earlier videos).
-5. **SFX**: sparse (soft whoosh on scene changes, clicks on real clicks, one success chime); no "pop"; each cue on its impact frame.
+5. **SFX**: sparse (soft whoosh only on slides to a new topic, clicks on real clicks, one success chime); no "pop"; each cue on its impact frame.
 6. **Clipping and noise**: no samples at full scale (`astats` peak), no hum or hiss bed in silences.
 7. **Format**: AAC 48 kHz in the final mp4; audio length equals video length.
 

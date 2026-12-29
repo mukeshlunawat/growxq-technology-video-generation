@@ -13,7 +13,7 @@ Work the way the owner's team has approved: the owner is the client, you are the
 1. Research with sources, 3 hooks, script (humanizer), storyboard whose time equals the voice length, then the **pre-go package in chat and STOP until the owner says GO**.
 2. Voice: house voice Smallest.ai `reva` unless the owner names another; do not ask (2026-12-24). Show stills of every scene for approval before rendering the full film.
 3. Real screens and real tool output; recordings are one continuous take; mocks only as a labelled last resort.
-4. Authored motion in Remotion, never slideshow cards, no crossfades. Propose a theme per video; do not always use black. Official brand in `brand/`.
+4. Calm channel look (2026-12-29): light ground, white cards, small neat text, one idea at a time, always a small subtle move that follows the voice; never heavy or over-animated, never a still slide, no crossfades. Mix the scene changes (in place, slide with a soft swoosh, panel beside, reshape, move closer), never one kind throughout. Familiar apps look real. Chapter pills fit each video. Strong hook copy. After a new look, one part for the owner's OK before the rest. Official brand in `brand/`.
 5. No voice gap over about 1.8 s, nothing that scrolls with no voice, text held 2.5-3 s, narrated objects fully in frame.
 6. Parts first (`output/<name>/Parts`), join only on GO. Deliverables only in `output/<name>/`.
 7. QA with concrete findings from full-size frames and a side-by-side with the reference film. Never approve because files exist.

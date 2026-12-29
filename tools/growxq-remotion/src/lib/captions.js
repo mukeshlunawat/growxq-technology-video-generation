@@ -4,6 +4,7 @@
 
 /** @param {string} txt @param {number} [MAX] @returns {string[]} */
 export function splitCaption(txt, MAX = 44) {
+  txt = txt.replace(/ dot (dev|app|com|org|io)\b/gi, '.$1'); // spoken "lovable dot dev" is shown as "lovable.dev"
   const words = txt.split(' ');
   const n = Math.max(1, Math.ceil(txt.length / MAX));
   if (n === 1) return [txt];

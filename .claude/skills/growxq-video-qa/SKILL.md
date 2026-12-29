@@ -26,7 +26,7 @@ Produces a 15-frame contact sheet and full-size cut-out and cut-in frames at eve
 - narrated objects fully in frame with margin; text not in the caption band; push-ins within 1.2-1.5x;
 - no clipped characters, no overlapping badges at window edges (the "Tax ID left blank" badge touching the edge was a real finding), no stacked caption lines;
 - screen scenes: real cursor, no lag, no back-and-forth scrolling, click lands on the control as the words say it, no flash or overlay glitch frames;
-- scene changes are pushes, no crossfade, no abrupt start;
+- scene changes are a mix, each kind doing its job (rules.md section 5): look at 10 frames a second across every change and list the kinds used; the same kind twice in a row (except in place), more than one reshape in a part, overlapping pictures, crossing cards or an abrupt start is blocking;
 - end card holds, logo rules respected (right version for the ground, not stretched, clear space), social glyphs present, music continues;
 - captions: GrowXQ, currency, hyphens, line length, no cue straddling a cut.
 

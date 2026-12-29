@@ -40,3 +40,17 @@ __pycache__/
 
 # Per-video working media (voice, takes, sfx copies); the shared copy lives in Google Drive
 tools/growxq-remotion/public-*/
+
+# --- no videos, images or stills in Git (owner, 2026-12-29): finished films, parts, stills and takes go to Google Drive ---
+# Only files the tools need to work are kept: brand logos and the skills' own reference pictures.
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+!brand/**
+!.claude/skills/**

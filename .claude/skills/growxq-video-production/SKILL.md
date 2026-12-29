@@ -14,7 +14,7 @@ These rules are the result of real rejected cuts and corrections (see `reference
 ## The five things that got cuts rejected. Do not repeat them.
 1. **Building before the GO.** No captures, voice generation, renders or assembly until the owner says GO. Show the pre-go package in chat and stop.
 2. **Fake or "mock" screens presented as real**, and **claiming skills were used when they were not.** Real tool output first; any mock is a last resort, labelled "Illustration", with narration worded to match. Never write in a log that a skill drove a scene unless you actually loaded and applied it.
-3. **Slideshow motion.** Cards that fade in and out are not motion graphics. Authored motion only (object choreography, camera moves, kinetic type, visual metaphors). No crossfades, no idle wobble.
+3. **Heavy or over-animated scenes (2026-12-29), and their opposite, slideshow motion.** Follow "Calm channel look" and "Calm, never still" in rules.md section 5; they win over louder motion skills. Mix the scene changes, each kind for its job ("Mix the scene changes", same section). Cards that fade in and out are not motion graphics. Calm authored motion only (small designed moves that explain the sentence). No crossfades, no idle wobble.
 4. **Dead air and lag.** Voice pauses over about 1.8 s while the screen scrolls or idles, scrolling back and forth, abrupt scene starts, text that goes by too fast to read.
 5. **Approving on "the files exist".** QA means concrete findings from full-size frames, never "looks fine".
 
@@ -29,7 +29,7 @@ These rules are the result of real rejected cuts and corrections (see `reference
 
 ## The pipeline (details in `references/pipeline.md`)
 1. **Research** with source URLs (official docs first).
-2. **Concept + 3 hooks**; pick one yourself and say which in one line (no pick-one question). Hook = human and belief-breaking; show "a normal X can't do this, this tool can" with the best real use case.
+2. **Concept + 3 hooks**; pick one yourself and say which in one line (no pick-one question). **The hook must be crisp and catchy in every video**: a cost, surprise or bold claim in the first 10 words, about 15 s in all (`references/rules.md` section 3). Hook = human and belief-breaking; show "a normal X can't do this, this tool can" with the best real use case.
 3. **Script**, voice-ready, run through the `humanizer` skill. Written at about 140 wpm; brought to 155-165 wpm after generation. Shown with the storyboard in one table.
 4. **Storyboard** whose total time matches the voice length. Note 3 things this video does better than the reference film and the previous video.
 5. **Pre-go package** in chat: hooks, story shape and why, timed script, storyboard table (real vs drawn per shot), sourced facts, open needs, proposed theme and accent. **STOP until GO.**
@@ -47,7 +47,7 @@ These rules are the result of real rejected cuts and corrections (see `reference
 ## Spec defaults
 Brand GrowXQ, for the GrowXQ learnings page. English only. Landscape 16:9, 1920x1080, constant 30 fps. Reels (9:16) only when asked. Length 2.5-3 minutes for a simple topic; longer only case by case when the topic needs it (reason stated in the pre-go package) (2026-12-28); split into a series if a topic will not fit. **Quality beats runtime**: never squeeze or rush text to hit a length (flag it once instead). Viewer: professionals new to tech and AI; general lessons suit any professional, member use-case videos are separate.
 
-Theme: **do not always use black.** Use the GrowXQ themes and vary them between videos (ink ground with paper cards, paper ground with ink, green accent variations). Official brand in `brand/BRAND.md`, logos in `brand/logos/`. Propose the theme in each pre-go package. Full brand rules: `references/brand.md`.
+Theme: **light paper ground by default, like the channel (2026-12-29).** Other GrowXQ themes only when the owner agrees (ink ground with paper cards, paper ground with ink, green accent variations). Official brand in `brand/BRAND.md`, logos in `brand/logos/`. Propose the theme in each pre-go package. Full brand rules: `references/brand.md`.
 
 ## Roles and sub-agents
 **The team** (`.claude/agents/`, 2026-12-28). You are the **manager**: start a video with `/video <topic>` (or `claude --agent growxq-manager`) and follow the stages and gates in `references/manager.md`; research and the script QA gate come before the owner's GO.

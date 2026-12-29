@@ -11,7 +11,7 @@ Roles map to sub-agents when you use them: scriptwriter/research, capture and as
 | 5 | **Pre-go package, in chat** | Hooks, story shape, timed script, storyboard table, sourced facts, open needs (accounts, plan, budget), proposed theme/accent. State plainly that nothing generates until GO. | **STOP: owner GO** |
 | 6 | Voice | House voice Smallest.ai `reva` unless the owner names one (do not ask). One generation, sentence by sentence. Bring each scene to 155-165 wpm with `atempo`. Check every boundary. Stills of every scene for approval before the full render. | owner approves stills |
 | 7 | Assets and captures | Real recordings (one continuous take per screen scene), licensed assets, `LICENSES.md`. | |
-| 8 | Scenes + assembly | Remotion per-scene compositions, push transitions, captions overlay. Parts first. | |
+| 8 | Scenes + assembly | Remotion per-scene compositions, a mix of scene changes (rules section 5), captions overlay. Parts first. | |
 | 9 | Sound and mix | earshot SFX on impact frames, synthesised music, -14 LUFS voice, music about 24 dB under, peak below -1 dB. | |
 | 10 | QA | Mechanical checks + own frame review + side-by-side with the reference. Findings sorted blocking / should-fix / nice-to-have. | |
 | 11 | Fix | At most 3 revision loops. A rejected cut restarts at research. | |

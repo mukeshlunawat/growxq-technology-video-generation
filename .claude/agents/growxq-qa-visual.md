@@ -24,3 +24,9 @@ Check, with frame times as evidence (rules: `growxq-video-qa/SKILL.md` section 2
 10. **Versus the reference film**: name at least three concrete things this cut does better, and anything it does worse. No visible improvement is blocking.
 
 Report: findings with frame time and file path, what is wrong, the suggested fix, and a severity guess. List the frames you inspected.
+
+**Calm channel look (owner, 2026-12-29):** anything heavy, bulky, crowded, tilted, bouncing or over-animated compared with the published GrowXQ YouTube videos (rules.md section 5) is a blocking finding.
+
+Equally blocking: a drawn scene that sits still like a slide, an abstract box where a familiar app should look real, or a chapter label that doesn't fit what the scene is about.
+
+**Mix the scene changes (owner, 2026-12-29):** step through every change at 10 frames a second and list its kind (in place, slide, panel beside, reshape, move closer). The same kind twice in a row (except in place), more than one reshape in a part, overlapping pictures, crossing cards or a staying card empty for more than about 0.4 s is blocking (rules.md section 5).
