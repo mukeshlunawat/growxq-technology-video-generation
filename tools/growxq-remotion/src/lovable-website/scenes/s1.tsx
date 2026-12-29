@@ -127,7 +127,7 @@ const Blank: React.FC<{ at: number }> = ({ at }) => {
 };
 
 const TELLS: [string, string][] = [['work', 'What you do'], ['people', 'Who you help'], ['phone', 'How to reach you']];
-const HARD: [string, string][] = [['pen', 'A designer'], ['code', 'Code'], ['calendar', 'Weeks of work']];
+const HARD: [string, string][] = [['pen', 'A designer'], ['code', 'Code'], ['people', 'Back and forth']];
 const ASK = 'Build a website for my tax practice.';
 
 /** Three cards stay exactly where they are; only their words and icons change. */

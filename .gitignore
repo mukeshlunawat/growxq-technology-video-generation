@@ -17,7 +17,8 @@ reference/*
 
 # --- generated per video inside the Remotion kit (the repo is public) ---
 **/public-*/vo/parts/
-**/public-*/footage/
+**/public-*/footage/**
+!**/public-*/footage/*.json
 **/public*/vo/**/*.wav
 **/public*/vo/**/*.flac
 **/public*/vo/**/*.mp3
@@ -39,7 +40,14 @@ out/
 __pycache__/
 
 # Per-video working media (voice, takes, sfx copies); the shared copy lives in Google Drive
-tools/growxq-remotion/public-*/
+# except the small timing files the scenes import, so a fresh copy type-checks
+tools/growxq-remotion/public-*/*
+!tools/growxq-remotion/public-*/vo/
+tools/growxq-remotion/public-*/vo/*
+!tools/growxq-remotion/public-*/vo/*.json
+!tools/growxq-remotion/public-*/footage/
+tools/growxq-remotion/public-*/footage/*
+!tools/growxq-remotion/public-*/footage/*.json
 
 # --- no videos, images or stills in Git (owner, 2026-12-29): finished films, parts, stills and takes go to Google Drive ---
 # Only files the tools need to work are kept: brand logos and the skills' own reference pictures.

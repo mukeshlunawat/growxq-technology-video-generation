@@ -1,0 +1,188 @@
+{
+ "s1": {
+  "total": 22.281,
+  "starts": [
+   0,
+   3.057,
+   8.245,
+   15.889
+  ],
+  "lens": [
+   2.557,
+   4.688,
+   7.244,
+   6.392
+  ],
+  "text": [
+   "Typing is slower than we think.",
+   "Your thoughts run ahead, while your fingers try to catch up.",
+   "We learned AI tools and automation to save time, but never noticed how much time typing takes.",
+   "Talking keeps up with your thinking, and that's where Claude's new quick write comes in."
+  ]
+ },
+ "s2": {
+  "total": 13.184,
+  "starts": [
+   0,
+   4.235
+  ],
+  "lens": [
+   3.835,
+   8.949
+  ],
+  "text": [
+   "Quick write is part of the Claude desktop app.",
+   "Hold one key, talk, and clean text lands where your cursor is, in most apps, like your email or a document."
+  ]
+ },
+ "s3": {
+  "total": 10.627,
+  "starts": [
+   0,
+   6.366
+  ],
+  "lens": [
+   5.966,
+   4.261
+  ],
+  "text": [
+   "Turn it on in Settings, Desktop app, Quick write, and switch on Dictate anywhere.",
+   "A Mac will also ask for Accessibility and Microphone access."
+  ]
+ },
+ "s4": {
+  "total": 15.262,
+  "starts": [
+   0,
+   3.809,
+   8.47,
+   12.705
+  ],
+  "lens": [
+   3.409,
+   4.261,
+   3.835,
+   2.557
+  ],
+  "text": [
+   "On a Mac, hold Right Command to talk.",
+   "Add Right Option to ask Claude to write for you.",
+   "Right Option alone lets you type your request instead.",
+   "The Windows keys are on screen."
+  ]
+ },
+ "s5": {
+  "total": 34.586,
+  "starts": [
+   0,
+   6.366,
+   12.506,
+   20.15,
+   21.402,
+   28.194
+  ],
+  "lens": [
+   5.966,
+   5.54,
+   7.244,
+   0.852,
+   6.392,
+   6.392
+  ],
+  "text": [
+   "Picture a client, Meera from Shah Textiles, who has emailed about her GST notice.",
+   "Click into your reply, hold Right Command, and talk the way you think.",
+   "Get a word wrong, add an um, then say fifteen days and change your mind to ten.",
+   "Let go.",
+   "The grammar is fixed, the um is gone, and only the ten days are kept.",
+   "It tidies the sentence, so it reads as if you had typed it with care."
+  ]
+ },
+ "s6": {
+  "total": 11.88,
+  "starts": [
+   0,
+   2.957,
+   9.749
+  ],
+  "lens": [
+   2.557,
+   6.392,
+   2.131
+  ],
+  "text": [
+   "The last line still sounds blunt.",
+   "Select it, hold Right Command and Right Option, and say, make it polite and short.",
+   "It is rewritten in place."
+  ]
+ },
+ "s7": {
+  "total": 13.584,
+  "starts": [
+   0,
+   2.105,
+   9.749
+  ],
+  "lens": [
+   1.705,
+   7.244,
+   3.835
+  ],
+  "text": [
+   "Can't talk out loud?",
+   "Select a clause in her engagement letter, hold Right Option, and type the words shorter, same meaning.",
+   "Then check it, because wording help isn't legal review."
+  ]
+ },
+ "s8": {
+  "total": 5.114,
+  "starts": [
+   0
+  ],
+  "lens": [
+   5.114
+  ],
+  "text": [
+   "It works the same for file notes, invoice reminders and budget commentary."
+  ]
+ },
+ "s9": {
+  "total": 22.507,
+  "starts": [
+   0,
+   3.809,
+   10.601,
+   19.098
+  ],
+  "lens": [
+   3.409,
+   6.392,
+   8.097,
+   3.409
+  ],
+  "text": [
+   "Before you send, read every name and amount.",
+   "What you say, and any text you select, is sent to Claude to be processed.",
+   "Your audio isn't stored, and your requests sit in a quick write list you can delete in Settings, Privacy.",
+   "So keep client details within your firm's policy."
+  ]
+ },
+ "s10": {
+  "total": 12.932,
+  "starts": [
+   0,
+   3.383,
+   10.375
+  ],
+  "lens": [
+   2.983,
+   6.392,
+   2.557
+  ],
+  "text": [
+   "That key was always on your keyboard.",
+   "Now it types your client replies as you talk, and you do the final read.",
+   "Follow GrowXQ for the next lesson."
+  ]
+ }
+}

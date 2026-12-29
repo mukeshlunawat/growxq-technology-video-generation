@@ -12,7 +12,7 @@ export const Rise: React.FC<{ at: number; until?: number; style?: React.CSSPrope
   return <div style={{ opacity: p * (1 - q), transform: `translateY(${(1 - p) * 16}px)`, ...style }}>{children}</div>;
 };
 export const Head: React.FC<{ at: number; until?: number; children: React.ReactNode }> = ({ at, until, children }) => (
-  <Rise at={at} until={until} style={{ position: 'absolute', left: 0, width: 1920, top: 176, textAlign: 'center', fontFamily: serif, fontWeight: 500, fontSize: 60, lineHeight: 1.1, color: C.ink }}>{children}</Rise>
+  <Rise at={at} until={until} style={{ position: 'absolute', left: 0, width: 1920, top: 176, textAlign: 'center', fontFamily: serif, fontVariantNumeric: 'lining-nums', fontWeight: 500, fontSize: 60, lineHeight: 1.1, color: C.ink }}>{children}</Rise>
 );
 /** Thin green line drawn under the words that matter. */
 export const Under: React.FC<{ at: number; children: React.ReactNode }> = ({ at, children }) => {
@@ -46,6 +46,9 @@ const PATHS: Record<string, [string, string]> = {
   phone: ['M6 4h3.5l1.5 4.5-2 1.5a11 11 0 0 0 5 5l1.5-2 4.5 1.5V18a2 2 0 0 1-2 2A14 14 0 0 1 4 6a2 2 0 0 1 2-2z', 'M15 4.5a5 5 0 0 1 4.5 4.5'],
   pen: ['M4.5 19.5l1-4.5L16 4.5l3.5 3.5L9 18.5z', 'M13.5 7l3.5 3.5'],
   code: ['M8 7l-5 5 5 5M16 7l5 5-5 5', 'M13.5 5l-3 14'],
+  mobile: ['M8 3h8a1.5 1.5 0 0 1 1.5 1.5v15A1.5 1.5 0 0 1 16 21H8a1.5 1.5 0 0 1-1.5-1.5v-15A1.5 1.5 0 0 1 8 3z', 'M10.5 18h3'],
+  mail: ['M3.5 6h17v12.5h-17z', 'M4 7l8 6 8-6'],
+  publish: ['M5 14v5h14v-5', 'M12 15V4.5M8 8.5l4-4 4 4'],
   calendar: ['M4 6h16v14H4zM8 3.5V8M16 3.5V8', 'M4 11h16'],
 };
 /** A line that draws itself once, starting at second `at`. */

@@ -1,5 +1,7 @@
 import React from 'react';
-import { ST } from '../kit';
+import { C, sans } from '../../lib/ui';
+import { Rise } from '../../lib/soft';
+import { ST, TOTAL } from '../kit';
 import { Mark, Step, Win } from '../screens';
 
 export const S7: React.FC = () => {
@@ -8,8 +10,9 @@ export const S7: React.FC = () => {
     <>
       <Win n={7}>
         <Mark n={7} at={s[0] + 3.0} until={s[1] - 0.15} r={[470, 527, 1010, 46]} />
+        <Rise at={s[0] + 3.4} until={s[1] - 0.45} style={{ position: 'absolute', right: 24, top: 505, background: C.white, border: `1.5px solid ${C.line}`, borderRadius: 14, padding: '10px 18px', fontFamily: sans, fontWeight: 500, fontSize: 26, color: C.ink }}>Wrong: it’s 27</Rise>
       </Win>
-      <Step n={1}>Ask ChatGPT</Step>
+      <Step n={1} until={TOTAL(7) + 0.2}>Ask ChatGPT</Step>
     </>
   );
 };
