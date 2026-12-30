@@ -8,6 +8,10 @@ One line per change to how videos are made. Owner's words and reasons: `.claude/
 - Calm but never still: small moves that follow the voice; familiar apps look real; comparisons stated plainly (rules.md section 5).
 - Chapter pills are named to fit each video; stronger hook copywriting pattern (rules.md section 3).
 - Mix the scene changes: in place, slide with a soft swoosh, panel beside, reshape, move closer, each for its job (rules.md section 5; `change` list in `film.tsx`). Older films keep `change: 'push'`.
+- QA cannot pass a film without the voice check: it now runs inside `verify.mjs`, and the QA lead reports its result.
+- House voice speed is 0.9 for the whole film (was 0.88), set when recording; no part may be more than 15% off the film's pace.
+- The voice is never stretched: the 155-165 wpm step is gone, slow sentences are generated again, and `scripts/qa/voice-pace.mjs` checks every sentence (rules.md section 9).
+- Pictures follow a voice that is recorded again later (`design` in `film.tsx`, `lib/retime.ts`).
 - Git ignores videos, images and stills; they go to Google Drive.
 - Kit: `src/lib/soft.tsx` and the new-project template now starts in this look.
 

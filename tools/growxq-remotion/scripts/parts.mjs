@@ -3,7 +3,7 @@
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { execFileSync } from 'node:child_process';
+import { execFileSync, spawnSync } from 'node:child_process';
 import { KIT, projectPaths } from './env.mjs';
 
 const [slug, cmd, arg] = process.argv.slice(2);
@@ -24,8 +24,11 @@ if (cmd === 'render') {
   for (const f of files) if (!fs.existsSync(f)) throw new Error(`missing ${f}`);
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), `${slug}-join-`));
   const frames = (f) => Number(execFileSync('ffprobe', ['-v', 'error', '-select_streams', 'v', '-show_entries', 'stream=nb_frames', '-of', 'csv=p=0', f]).toString().replace(/[^0-9]/g, ''));
+  // level the parts first (at most 1.5 dB each way), so the voice does not jump at a join
+  const lufs = files.map((f) => { const l = spawnSync('ffmpeg', ['-hide_banner', '-nostats', '-i', f, '-vn', '-af', 'ebur128', '-f', 'null', '-'], { encoding: 'utf8' }).stderr; return Number(l.slice(l.lastIndexOf('Integrated')).match(/I:\s+(-?[\d.]+)/)[1]); });
+  const mid = [...lufs].sort((x, y) => x - y)[Math.floor(lufs.length / 2)], gain = lufs.map((x) => Math.max(-1.5, Math.min(1.5, mid - x)).toFixed(2));
   // re-encode (not stream copy) so joins add no timing gaps; pad each part's audio to its video length
-  const chain = files.map((f, i) => `[${i}:v]setpts=PTS-STARTPTS[v${i}];[${i}:a]apad,atrim=0:${(frames(f) / 30).toFixed(6)},asetpts=PTS-STARTPTS[a${i}];`).join('');
+  const chain = files.map((f, i) => `[${i}:v]setpts=PTS-STARTPTS[v${i}];[${i}:a]volume=${gain[i]}dB,apad,atrim=0:${(frames(f) / 30).toFixed(6)},asetpts=PTS-STARTPTS[a${i}];`).join('');
   run('ffmpeg', ['-v', 'error', '-y', ...files.flatMap((f) => ['-i', f]), '-filter_complex', `${chain}${files.map((_, i) => `[v${i}][a${i}]`).join('')}concat=n=${files.length}:v=1:a=1[v][a]`, '-map', '[v]', '-map', '[a]', '-r', '30', '-c:v', 'libx264', '-crf', '16', '-pix_fmt', 'yuv420p', '-c:a', 'pcm_s16le', `${tmp}/joined.mov`]);
   run('node', ['scripts/finish.mjs', slug, `${tmp}/joined.mov`]);
 } else console.log('usage: parts.mjs <slug> render <n|1,2|all> | assemble');

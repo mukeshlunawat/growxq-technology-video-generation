@@ -20,7 +20,7 @@ These rules are the result of real rejected cuts and corrections (see `reference
 
 ## Non-negotiable gates
 - **GO gate**: research, concept, script and storyboard may be prepared and must be shown **inline in chat**; then STOP. An explicit "produce end to end" counts as GO (named checkpoints such as "let me pick the voice" still stop).
-- **Voice**: house voice Smallest.ai `reva` unless the owner names another; do not ask (2026-12-24, replaces the old voice gate). Pace each scene to about 155-165 wpm.
+- **Voice**: house voice Smallest.ai `reva` unless the owner names another; do not ask (2026-12-24, replaces the old voice gate). The voice is never stretched; `scripts/qa/voice-pace.mjs` must pass (2026-12-29).
 - **Stills gate** (2026-12-24): show a still of every scene for approval before rendering the full film.
 - **Publish gate**: never publish, upload, post or send anything outside without explicit OK. Never use any social-publish tool.
 - **Secrets**: API keys live in the git-ignored `.env` in the project folder (older setups: `~/.growxq/.env`); never committed. Never print them. If one is pasted in chat, advise rotating it.
@@ -30,10 +30,10 @@ These rules are the result of real rejected cuts and corrections (see `reference
 ## The pipeline (details in `references/pipeline.md`)
 1. **Research** with source URLs (official docs first).
 2. **Concept + 3 hooks**; pick one yourself and say which in one line (no pick-one question). **The hook must be crisp and catchy in every video**: a cost, surprise or bold claim in the first 10 words, about 15 s in all (`references/rules.md` section 3). Hook = human and belief-breaking; show "a normal X can't do this, this tool can" with the best real use case.
-3. **Script**, voice-ready, run through the `humanizer` skill. Written at about 140 wpm; brought to 155-165 wpm after generation. Shown with the storyboard in one table.
+3. **Script**, voice-ready, run through the `humanizer` skill. Written at about 140 wpm. Shown with the storyboard in one table.
 4. **Storyboard** whose total time matches the voice length. Note 3 things this video does better than the reference film and the previous video.
 5. **Pre-go package** in chat: hooks, story shape and why, timed script, storyboard table (real vs drawn per shot), sourced facts, open needs, proposed theme and accent. **STOP until GO.**
-6. **Voice**: house voice `reva` unless the owner names one, one generation, pace to 155-165 wpm (`growxq-voice-script`). Stills of every scene for approval before the full render.
+6. **Voice**: house voice `reva` unless the owner names one, one generation, never stretched; `scripts/qa/voice-pace.mjs` must pass (`growxq-voice-script`). Stills of every scene for approval before the full render.
 7. **Real captures and licensed assets**, logged in `LICENSES.md` (`growxq-screen-recording`).
 8. **Scenes, assembly, captions** in Remotion (`growxq-remotion-build`).
 9. **Sound and mix**: voice -14 LUFS, music about 24 dB under, SFX on impact frames.

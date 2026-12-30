@@ -2,6 +2,7 @@ import React from 'react';
 import { AbsoluteFill, Audio, Composition, Easing, Freeze, Img, Sequence, interpolate, staticFile, useCurrentFrame } from 'remotion';
 import { C, clamp, sans } from './ui';
 import { timeChunks } from './captions.js';
+import { toDesign, toVoice } from './retime';
 
 export const FPS = 30;
 export type VoScene = { total: number; starts: number[]; lens: number[]; text: string[] };
@@ -10,6 +11,8 @@ export type Change = 'seamless' | 'push' | 'closer';
 export type FilmConfig = {
   /** public/<dir>/vo/vo-timing.json */
   vo: Record<string, VoScene>;
+  /** The timing the scenes and `sfx` were built on, when the voice was recorded again later: pictures and sounds then follow the new voice. */
+  design?: Record<string, VoScene>;
   scenes: React.FC[];
   /** seconds of silence before the voice starts in each scene (breath after the push) */
   pre: number[];
@@ -47,7 +50,14 @@ export function buildFilm(cfg: FilmConfig) {
     if (n <= 0 || n >= SCENES.length || PUSH === 0 || cfg.cutInto?.includes(n)) return undefined;
     return (Array.isArray(cfg.change) ? cfg.change[n] : cfg.change) ?? 'seamless';
   };
-  const V = Object.values(cfg.vo);
+  const V = Object.values(cfg.vo), D = cfg.design ? Object.values(cfg.design) : undefined;
+  const Follow: React.FC<{ i: number; children: React.ReactNode }> = ({ i, children }) => {
+    const f = useCurrentFrame();
+    if (!D) return <>{children}</>;
+    // Remotion stops a clock at the end of the composition, and the design time can run past it: so hold the clock near 0 and shift the scene instead.
+    const g = Math.max(0, toDesign(V[i], D[i], f / FPS) * FPS), whole = Math.floor(g);
+    return <Freeze frame={g - whole}><Sequence from={-whole} layout="none">{children}</Sequence></Freeze>;
+  };
   const ground = cfg.ground ?? (theme === 'dark' ? C.ink : C.paper);
   const fg = theme === 'dark' ? C.paper : C.ink;
   const logo = theme === 'dark' ? 'growxq-logo-on-dark.svg' : 'growxq-logo-on-light.svg';
@@ -69,7 +79,7 @@ export function buildFilm(cfg: FilmConfig) {
     const pre = Math.round(PRE[i] * FPS);
     return (
       <AbsoluteFill style={{ opacity: a * (1 - b), transform: `translateX(${1920 * (1 - inP - outP)}px) scale(${size})` }}>
-        <Sequence from={pre}><Scene /></Sequence>
+        <Sequence from={pre}><Follow i={i}><Scene /></Follow></Sequence>
         {pre && f < pre ? <Freeze frame={0}><Scene /></Freeze> : null}
       </AbsoluteFill>
     );
@@ -119,7 +129,7 @@ export function buildFilm(cfg: FilmConfig) {
 
   const SFX: SfxCue[] = [];
   SCENES.forEach((_, i) => { if (opens(i) === 'push') SFX.push([i, 0.12 - PRE[i], 'whoosh', 0.14]); });
-  SFX.push(...(cfg.sfx ?? []));
+  SFX.push(...(cfg.sfx ?? []).map(([i, t, name, v]): SfxCue => [i, D ? toVoice(V[i], D[i], t) : t, name, v]));
 
   const Film: React.FC<{ only?: number }> = ({ only }) => (
     <AbsoluteFill style={{ background: ground, color: fg }}>

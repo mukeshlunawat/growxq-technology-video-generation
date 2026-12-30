@@ -5,12 +5,12 @@
   "scenes": [
     {
       "gap": [
-        0.45,
-        0.6,
-        0.35,
-        0.55,
-        0.25,
-        0.5
+        0.48,
+        0.64,
+        0.37,
+        0.59,
+        0.27,
+        0.53
       ],
       "sentences": [
         "A new client just searched for your firm.",
@@ -20,6 +20,15 @@
         "Building one used to be hard.",
         "AI made it easy.",
         "So let's build yours, and make it live."
+      ],
+      "speeds": [
+        0.88,
+        0.88,
+        0.88,
+        0.88,
+        0.88,
+        0.88,
+        1
       ]
     },
     {
@@ -46,26 +55,39 @@
         "It keeps what a firm's site needs in one place.",
         "A phone preview, a contact form that saves enquiries, a security check, and one Publish button.",
         "If you're not technical, that's less to figure out."
+      ],
+      "speeds": [
+        0.88,
+        0.88,
+        1,
+        0.88,
+        0.88
       ]
     },
     {
       "gap": [
-        0.3,
-        0.3,
-        0.4
+        0.33,
+        0.33,
+        0.44
       ],
       "sentences": [
         "There's one hard part.",
         "Lovable needs to know all about your company.",
         "What you do, who you help, and how you work.",
         "Writing all that takes time, and most firms are too busy for it."
+      ],
+      "speeds": [
+        1,
+        0.88,
+        0.88,
+        0.88
       ]
     },
     {
       "gap": [
-        0.4,
-        0.3,
-        0.4
+        0.45,
+        0.34,
+        0.45
       ],
       "sentences": [
         "That's where ChatGPT comes in, for two reasons.",
@@ -76,23 +98,29 @@
     },
     {
       "gap": [
-        0.4,
-        0.5,
-        0.4
+        0.37,
+        0.46,
+        0.37
       ],
       "sentences": [
         "Paste our detailed prompt, a set of written instructions, into ChatGPT.",
         "You'll find it in the description, and on the templates page at GrowXQ.com.",
         "It tells ChatGPT to use what it already knows, and ask you about the rest.",
         "And it says: don't invent testimonials, numbers or awards."
+      ],
+      "speeds": [
+        1,
+        1,
+        0.88,
+        1
       ]
     },
     {
       "gap": [
-        0.4,
-        0.3,
-        0.5,
-        0.4
+        0.45,
+        0.34,
+        0.57,
+        0.45
       ],
       "sentences": [
         "First it lists what it knows, so correct anything that's wrong.",
@@ -100,17 +128,24 @@
         "Leave out client names and figures.",
         "It turns all that into a brief for Lovable.",
         "Read it before you copy it."
+      ],
+      "speeds": [
+        1,
+        0.88,
+        0.88,
+        0.88,
+        0.88
       ]
     },
     {
       "gap": [
-        0.3,
-        0.3,
-        0.5,
-        0.4,
-        0.3,
-        0.4,
-        0.4
+        0.33,
+        0.33,
+        0.55,
+        0.44,
+        0.33,
+        0.44,
+        0.44
       ],
       "sentences": [
         "Now open Lovable, and create your account.",
@@ -121,13 +156,23 @@
         "Attach a screenshot of it, and ask for that style.",
         "Tell Lovable not to copy its words, logo or pictures.",
         "Then send."
+      ],
+      "speeds": [
+        0.88,
+        0.88,
+        0.88,
+        0.88,
+        0.88,
+        0.88,
+        0.88,
+        1
       ]
     },
     {
       "gap": [
-        1.2,
-        0.6,
-        0.4
+        1.47,
+        0.74,
+        0.49
       ],
       "sentences": [
         "Lovable says a first version takes a few minutes, so we've cut the wait.",
@@ -138,11 +183,11 @@
     },
     {
       "gap": [
-        0.3,
-        0.4,
-        0.6,
-        0.5,
-        0.4
+        0.39,
+        0.52,
+        0.78,
+        0.65,
+        0.52
       ],
       "sentences": [
         "You'll want changes.",
@@ -151,14 +196,22 @@
         "If it asks you a question, just answer it.",
         "There it is.",
         "Then switch to the phone view, because clients will open it on their phones."
+      ],
+      "speeds": [
+        1,
+        0.88,
+        0.88,
+        0.88,
+        0.88,
+        0.88
       ]
     },
     {
       "gap": [
-        0.3,
-        0.3,
-        0.4,
-        0.4
+        0.31,
+        0.31,
+        0.42,
+        0.42
       ],
       "sentences": [
         "Before you publish, read every line.",
@@ -170,8 +223,8 @@
     },
     {
       "gap": [
-        0.3,
-        0.8
+        0.34,
+        0.91
       ],
       "sentences": [
         "Happy with it?",
@@ -181,8 +234,8 @@
     },
     {
       "gap": [
-        0.5,
-        0.4
+        0.57,
+        0.46
       ],
       "sentences": [
         "In the next video, we'll finish the setup and give it your own web address.",

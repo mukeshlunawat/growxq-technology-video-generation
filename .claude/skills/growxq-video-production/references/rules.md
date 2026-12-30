@@ -94,9 +94,11 @@ This is the one rulebook. Every rule here is current; there are no "newer sectio
 - Workflow Automation style: tool-neutral (say "AI", no AI brand names on screen), light paper theme, chapter pills, captions burned in.
 
 ## 9. Voice
-- **House voice (2026-12-24):** Smallest.ai `reva`, model `lightning_v3.1_pro`, speed 0.88, unless the owner names another. Do not ask. Sarvam is the alternative provider.
+- **House voice (2026-12-24):** Smallest.ai `reva`, model `lightning_v3.1_pro`, speed 0.9 (owner, 2026-12-30; was 0.88), unless the owner names another. Do not ask. Sarvam is the alternative provider.
 - One file per sentence, so a cut never lands mid-sentence. `[pause X]` only between finished sentences; no mid-sentence ellipses (use a comma or dash).
-- After generation, bring each scene to about 155-165 wpm with ffmpeg `atempo` and scale that scene's timing by the same factor. Check every sentence boundary and report it; repair by regenerating only the affected paragraph.
+- **Never stretch the voice (owner, 2026-12-29, replaces the 155-165 wpm `atempo` step):** use each sentence exactly as the voice spoke it. No `atempo` or other time-stretching, up or down, and no words-per-minute target after generation. If a sentence drags, generate that sentence again at a faster speed (`"speeds"` in `script.json`, one per sentence). If a scene feels rushed, add a short pause between sentences or cut words. The pictures follow the voice, never the other way round (`design` in `film.tsx`). `node scripts/qa/voice-pace.mjs <slug>` checks every sentence and must pass before parts are rendered and again in QA; a stretched or dragging sentence is blocking.
+- **One consistent pace (owner, 2026-12-30):** the whole film is recorded at 0.9. Only a dragging sentence goes up, to at most 1.0. No part may be more than 15% slower or faster than the film's middle part; `voice-pace.mjs` checks this too, and a fail is blocking.
+- Check every sentence boundary and report it; repair by regenerating only the affected sentence.
 - **Lag rule (2026-12-14):** no voice pause over about 1.8 s while the screen idles or scrolls; no section where the screen moves and nothing is said. Re-time voice gaps and the shot list together.
 
 ## 10. Captions, music and sound
