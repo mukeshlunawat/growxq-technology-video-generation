@@ -19,7 +19,7 @@ const now = Date.now();
 const notes = [];
 
 // Text the harness injects for agents, other sessions and background tasks: never the owner's own words.
-const INJECTED = /<agent-message\b|<cross-session-message\b|<task-notification\b|\[Subagent hand-back\]|Another Claude session sent a message|SYSTEM NOTIFICATION - NOT USER INPUT|<teammate-message\b/i;
+const INJECTED = /<agent-message\b|<cross-session-message\b|<task-notification\b|<telegram-reply\b|\[Subagent hand-back\]|Another Claude session sent a message|SYSTEM NOTIFICATION - NOT USER INPUT|<teammate-message\b/i;
 if (INJECTED.test(prompt)) process.exit(0);
 
 // The owner's typed text only: drop pasted blocks and quoted lines, which may carry other people's words.

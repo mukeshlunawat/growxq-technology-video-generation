@@ -31,3 +31,6 @@ Whatever the channel, a hand-over always includes: the baked takes and their `.c
 
 ## Deliverables back to the owner
 Final mp4, SRT, thumbnail, Packaging.md and QA report go to `Technology/Videos/<video name>/` in Drive (`scripts/sync-drive.mjs <slug>` where Drive for desktop runs; the Drive connector in a cloud session). Check size after upload, and replace files in place.
+
+## Claude desktop app takes (2026-12-28)
+Computer use cannot click or type in the Claude desktop app (tier "read", no workaround allowed). For Claude-desktop-only features the owner performs the clicks while Claude runs the recorder; everything else (other desktop apps at full tier, browser takes) Claude drives itself.

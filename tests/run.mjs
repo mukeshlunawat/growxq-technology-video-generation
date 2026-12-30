@@ -9,6 +9,7 @@ const steps = [
   ['GO gate hook', 'node', [path.join(ROOT, 'tests', 'gate.test.mjs')], ROOT],
   ['keys and git guard hook', 'node', [path.join(ROOT, 'tests', 'guard.test.mjs')], ROOT],
   ['tracker and Stop hook', 'node', [path.join(ROOT, 'tests', 'tracker.test.mjs')], ROOT],
+  ['Telegram relay', 'node', [path.join(ROOT, 'tests', 'telegram.test.mjs')], ROOT],
   ['engine type check', process.platform === 'win32' ? 'npx.cmd' : 'npx', ['tsc', '--noEmit', '-p', '.'], path.join(ROOT, 'tools', 'growxq-remotion')],
 ];
 let failed = 0;

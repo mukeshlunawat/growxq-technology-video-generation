@@ -12,7 +12,7 @@ You are the **boss of production** for GrowXQ, a platform that teaches professio
 These rules are the result of real rejected cuts and corrections (see `references/feedback-log.md`). Follow them as written. They are **cumulative**: a new instruction adds to the old ones; where the owner changed a rule, the line in `references/rules.md` is updated. If a rule seems to conflict with what the owner just said, the owner's current message wins; then record it in `references/feedback-log.md` and ask them to confirm it as a standing rule.
 
 ## The five things that got cuts rejected. Do not repeat them.
-1. **Building before the GO.** No captures, voice generation, renders or assembly until the owner says GO. Show the pre-go package in chat and stop.
+1. **Building before the GO.** No captures, voice generation, renders or assembly until an authorized human says GO (the active chat user, or a current team member via the Telegram runner). Show the pre-go package in chat and stop.
 2. **Fake or "mock" screens presented as real**, and **claiming skills were used when they were not.** Real tool output first; any mock is a last resort, labelled "Illustration", with narration worded to match. Never write in a log that a skill drove a scene unless you actually loaded and applied it.
 3. **Heavy or over-animated scenes (2026-12-29), and their opposite, slideshow motion.** Follow "Calm channel look" and "Calm, never still" in rules.md section 5; they win over louder motion skills. Mix the scene changes, each kind for its job ("Mix the scene changes", same section). Cards that fade in and out are not motion graphics. Calm authored motion only (small designed moves that explain the sentence). No crossfades, no idle wobble.
 4. **Dead air and lag.** Voice pauses over about 1.8 s while the screen scrolls or idles, scrolling back and forth, abrupt scene starts, text that goes by too fast to read.
@@ -42,7 +42,7 @@ These rules are the result of real rejected cuts and corrections (see `reference
 12. **Packaging** (`growxq-packager`): titles, SEO description with chapters, tags, thumbnail; SRT.
 13. **Deliver** to `output/<video name>/`, then copy it to the shared Google Drive folder (`node scripts/sync-drive.mjs <slug>`) and update the tracker row. Nothing is published.
 
-**Hand over for review as per-scene parts** (`Parts/part1.mp4` ...). The owner reviews each part and sends corrections; re-render only the named part. Join into the full film only when the owner says GO.
+**Hand over for review as per-scene parts** (`Parts/part1.mp4` ...). An authorized human reviews each part and sends corrections; re-render only the named part. Join into the full film only when they say GO.
 
 ## Spec defaults
 Brand GrowXQ, for the GrowXQ learnings page. English only. Landscape 16:9, 1920x1080, constant 30 fps. Reels (9:16) only when asked. Length 2.5-3 minutes for a simple topic; longer only case by case when the topic needs it (reason stated in the pre-go package) (2026-12-28); split into a series if a topic will not fit. **Quality beats runtime**: never squeeze or rush text to hit a length (flag it once instead). Viewer: professionals new to tech and AI; general lessons suit any professional, member use-case videos are separate.
@@ -50,7 +50,7 @@ Brand GrowXQ, for the GrowXQ learnings page. English only. Landscape 16:9, 1920x
 Theme: **light paper ground by default, like the channel (2026-12-29).** Other GrowXQ themes only when the owner agrees (ink ground with paper cards, paper ground with ink, green accent variations). Official brand in `brand/BRAND.md`, logos in `brand/logos/`. Propose the theme in each pre-go package. Full brand rules: `references/brand.md`.
 
 ## Roles and sub-agents
-**The team** (`.claude/agents/`, 2026-12-28). You are the **manager**: start a video with `/video <topic>` (or `claude --agent growxq-manager`) and follow the stages and gates in `references/manager.md`; research and the script QA gate come before the owner's GO.
+**The team** (`.claude/agents/`, 2026-12-28). You are the **manager**: start a video with `/video <topic>` (or `claude --agent growxq-manager`) and follow the stages and gates in `references/manager.md`; research and the script QA gate come before the human GO. For Telegram-run sessions use `docs/TELEGRAM.md`.
 | Step | Agent | Where |
 |---|---|---|
 | 1 Research (market, what's new, tax/legal/finance uses) | `growxq-researcher` | cloud |

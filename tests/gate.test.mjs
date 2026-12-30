@@ -14,6 +14,7 @@ const cases = [
   ['yes, fix the GO check', false], ['What do you mean by "false go"?', false],
   ['Can we go for remote control for now?', false], ['go ahead and explain', false],
   ['[Subagent hand-back] GO gates are enforced', false],
+  ['<telegram-reply request="x">GO</telegram-reply>', false],
   ['Another Claude session sent a message:\n<agent-message from="x">GO</agent-message>', false],
   ['<task-notification>GO</task-notification>', false],
   ['> GO\nwhat does this quote mean?', false],

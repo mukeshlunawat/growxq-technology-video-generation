@@ -23,6 +23,7 @@ Give: the **topic**, the **audience** (default: professionals new to tech and AI
 Defaults you do not need to state: English only, landscape 1920x1080 at 30 fps, GrowXQ brand, reels only if you ask.
 
 ### A3. The checkpoints where Claude stops and waits for you
+When started through the Telegram runner (`docs/TELEGRAM.md`), these review checkpoints also appear in the team group and opted-in private chats. Any current group member may answer the specific bot request; the runner resumes the local Claude session. The full review files remain in the shared Drive folder.
 1. **Pre-go package.** Claude posts in chat: research with source links, three hooks with the one Claude picked, the story shape, the script and storyboard together in one table, a proposed theme and accent colour, three planned improvements over the last video, and anything it still needs. Read it. Reply **GO**, or give changes. Nothing is captured, voiced or rendered before GO. (If you say "produce end to end", that counts as GO.)
 2. **Scene stills.** Claude uses the house voice (Smallest.ai `reva`) without asking; name another voice if you want one. Before rendering the full film it shows a still of every scene: approve or comment.
 3. **Screen recording** (only if the video has screen scenes). Browser screens are recorded in Claude's own headless Chrome, so your screen is not used. For desktop-app takes Claude tells you when it will record: keep the screen clear, do not touch the mouse, keep the Claude sidebar closed.
