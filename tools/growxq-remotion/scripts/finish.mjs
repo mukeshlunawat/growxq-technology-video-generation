@@ -27,11 +27,14 @@ execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', raw, '-stream_loop', '-1', '-
 
 const stamp = (s) => new Date(Math.round(s * 1000)).toISOString().slice(11, 23).replace('.', ',');
 // Same whole-frame timeline as src/lib/film.tsx (LEN and voAt are rounded to frames), so captions do not drift over many scenes.
+const capFile = path.join(pub, 'vo', 'captions.json'); // word-timed lines, when the project has them
+const capSet = fs.existsSync(capFile) ? JSON.parse(fs.readFileSync(capFile, 'utf8')) : {};
 let frame = 0, n = 0; const srt = [];
 vo.forEach((s, i) => {
   const voStart = (frame + Math.round(cfg.pre[i] * 30)) / 30;
-  s.text.forEach((txt, k) => {
-    for (const [a, b, c] of timeChunks(txt, voStart + s.starts[k], s.lens[k])) srt.push(`${++n}\n${stamp(a)} --> ${stamp(b)}\n${c}\n`);
+  const lines = capSet[`s${i + 1}`] ?? s.text.flatMap((txt, k) => timeChunks(txt, s.starts[k], s.lens[k]));
+  lines.forEach(([x, y, c]) => {
+    const a = voStart + x, b = voStart + y; srt.push(`${++n}\n${stamp(a)} --> ${stamp(b)}\n${c}\n`);
   });
   frame += Math.round((cfg.pre[i] + s.total + cfg.tail[i]) * 30);
 });

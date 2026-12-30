@@ -1,0 +1,248 @@
+{
+  "provider": "smallest",
+  "voice": "reva",
+  "speed": 0.88,
+  "scenes": [
+    {
+      "gap": [
+        0.48,
+        0.64,
+        0.37,
+        0.59,
+        0.27,
+        0.53
+      ],
+      "sentences": [
+        "A new client just searched for your firm.",
+        "You weren't found. Another firm was.",
+        "Today, most new clients check you online before they trust you.",
+        "And your website is the main place you earn that trust.",
+        "Building one used to be hard.",
+        "AI made it easy.",
+        "So let's build yours, and make it live."
+      ],
+      "speeds": [
+        0.88,
+        0.88,
+        0.88,
+        0.88,
+        0.88,
+        0.88,
+        1
+      ]
+    },
+    {
+      "gap": [
+        0.3,
+        0.4
+      ],
+      "sentences": [
+        "We'll use Lovable, at lovable dot dev.",
+        "You describe the website you want in plain English, and it makes a first version you can change.",
+        "Our example is Neemstone, a made-up tax and accounting practice."
+      ]
+    },
+    {
+      "gap": [
+        0.3,
+        0.4,
+        0.4,
+        0.5
+      ],
+      "sentences": [
+        "ChatGPT and Claude can build web pages too.",
+        "But Lovable is made for building websites and apps.",
+        "It keeps what a firm's site needs in one place.",
+        "A phone preview, a contact form that saves enquiries, a security check, and one Publish button.",
+        "If you're not technical, that's less to figure out."
+      ],
+      "speeds": [
+        0.88,
+        0.88,
+        1,
+        0.88,
+        0.88
+      ]
+    },
+    {
+      "gap": [
+        0.33,
+        0.33,
+        0.44
+      ],
+      "sentences": [
+        "There's one hard part.",
+        "Lovable needs to know all about your company.",
+        "What you do, who you help, and how you work.",
+        "Writing all that takes time, and most firms are too busy for it."
+      ],
+      "speeds": [
+        1,
+        0.88,
+        0.88,
+        0.88
+      ]
+    },
+    {
+      "gap": [
+        0.45,
+        0.34,
+        0.45
+      ],
+      "sentences": [
+        "That's where ChatGPT comes in, for two reasons.",
+        "One, if you use it every day, chances are it already knows a lot about your firm.",
+        "So it can draft what your website should say.",
+        "Two, planning there can save you some Lovable credits, the balance Lovable uses up as it works."
+      ]
+    },
+    {
+      "gap": [
+        0.37,
+        0.46,
+        0.37
+      ],
+      "sentences": [
+        "Paste our detailed prompt, a set of written instructions, into ChatGPT.",
+        "You'll find it in the description, and on the templates page at GrowXQ.com.",
+        "It tells ChatGPT to use what it already knows, and ask you about the rest.",
+        "And it says: don't invent testimonials, numbers or awards."
+      ],
+      "speeds": [
+        1,
+        1,
+        0.88,
+        1
+      ]
+    },
+    {
+      "gap": [
+        0.45,
+        0.34,
+        0.57,
+        0.45
+      ],
+      "sentences": [
+        "First it lists what it knows, so correct anything that's wrong.",
+        "Then answer its questions in plain sentences.",
+        "Leave out client names and figures.",
+        "It turns all that into a brief for Lovable.",
+        "Read it before you copy it."
+      ],
+      "speeds": [
+        1,
+        0.88,
+        0.88,
+        0.88,
+        0.88
+      ]
+    },
+    {
+      "gap": [
+        0.33,
+        0.33,
+        0.55,
+        0.44,
+        0.33,
+        0.44,
+        0.44
+      ],
+      "sentences": [
+        "Now open Lovable, and create your account.",
+        "Continue with Google, or just use your email.",
+        "It's a quick, simple step.",
+        "Then paste that brief into the box.",
+        "Seen a website you love?",
+        "Attach a screenshot of it, and ask for that style.",
+        "Tell Lovable not to copy its words, logo or pictures.",
+        "Then send."
+      ],
+      "speeds": [
+        0.88,
+        0.88,
+        0.88,
+        0.88,
+        0.88,
+        0.88,
+        0.88,
+        1
+      ]
+    },
+    {
+      "gap": [
+        1.47,
+        0.74,
+        0.49
+      ],
+      "sentences": [
+        "Lovable says a first version takes a few minutes, so we've cut the wait.",
+        "Here it is.",
+        "Our services are there, and so is the phone number.",
+        "And you can see the style we asked for."
+      ]
+    },
+    {
+      "gap": [
+        0.39,
+        0.52,
+        0.78,
+        0.65,
+        0.52
+      ],
+      "sentences": [
+        "You'll want changes.",
+        "Type them in the chat box on the left, one at a time.",
+        "We'll ask for a short section called What to bring to your first meeting.",
+        "If it asks you a question, just answer it.",
+        "There it is.",
+        "Then switch to the phone view, because clients will open it on their phones."
+      ],
+      "speeds": [
+        1,
+        0.88,
+        0.88,
+        0.88,
+        0.88,
+        0.88
+      ]
+    },
+    {
+      "gap": [
+        0.31,
+        0.31,
+        0.42,
+        0.42
+      ],
+      "sentences": [
+        "Before you publish, read every line.",
+        "Check the names, services and phone number.",
+        "Delete any testimonial or figure you never gave it.",
+        "Send a test message through the contact form, and make sure you can find it.",
+        "Professional bodies have rules for websites, and for advocates they're strict, so check yours first."
+      ]
+    },
+    {
+      "gap": [
+        0.34,
+        0.91
+      ],
+      "sentences": [
+        "Happy with it?",
+        "Press Publish, at the top right, check the address, and confirm.",
+        "Your site is live, on a lovable dot app address anyone with the link can open."
+      ]
+    },
+    {
+      "gap": [
+        0.57,
+        0.46
+      ],
+      "sentences": [
+        "In the next video, we'll finish the setup and give it your own web address.",
+        "Grab the prompt from the description, and build yours.",
+        "Follow GrowXQ for the next lesson, and show us your site in the comments."
+      ]
+    }
+  ],
+  "model": "lightning_v3.1_pro"
+}

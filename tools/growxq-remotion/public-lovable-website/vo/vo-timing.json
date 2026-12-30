@@ -1,0 +1,389 @@
+{
+ "s1": {
+  "total": 21.072,
+  "starts": [
+   0,
+   3.147,
+   6.753,
+   11.241,
+   15.01,
+   16.977,
+   18.591
+  ],
+  "lens": [
+   2.667,
+   2.965,
+   4.119,
+   3.179,
+   1.697,
+   1.084,
+   2.48
+  ],
+  "raw": [
+   2.667,
+   2.965,
+   4.119,
+   3.179,
+   1.697,
+   1.084,
+   2.48
+  ],
+  "text": [
+   "A new client just searched for your firm.",
+   "You weren't found. Another firm was.",
+   "Today, most new clients check you online before they trust you.",
+   "And your website is the main place you earn that trust.",
+   "Building one used to be hard.",
+   "AI made it easy.",
+   "So let's build yours, and make it live."
+  ]
+ },
+ "s2": {
+  "total": 13.735,
+  "starts": [
+   0,
+   3.537,
+   9.317
+  ],
+  "lens": [
+   3.237,
+   5.38,
+   4.418
+  ],
+  "raw": [
+   3.237,
+   5.38,
+   4.418
+  ],
+  "text": [
+   "We'll use Lovable, at lovable dot dev.",
+   "You describe the website you want in plain English, and it makes a first version you can change.",
+   "Our example is Neemstone, a made-up tax and accounting practice."
+  ]
+ },
+ "s3": {
+  "total": 20.837,
+  "starts": [
+   0,
+   3.264,
+   7.007,
+   10.414,
+   18.129
+  ],
+  "lens": [
+   2.964,
+   3.343,
+   3.007,
+   7.216,
+   2.708
+  ],
+  "raw": [
+   2.964,
+   3.343,
+   3.007,
+   7.216,
+   2.708
+  ],
+  "text": [
+   "ChatGPT and Claude can build web pages too.",
+   "But Lovable is made for building websites and apps.",
+   "It keeps what a firm's site needs in one place.",
+   "A phone preview, a contact form that saves enquiries, a security check, and one Publish button.",
+   "If you're not technical, that's less to figure out."
+  ]
+ },
+ "s4": {
+  "total": 12.204,
+  "starts": [
+   0,
+   1.379,
+   4.632,
+   8.165
+  ],
+  "lens": [
+   1.049,
+   2.923,
+   3.093,
+   4.039
+  ],
+  "raw": [
+   1.049,
+   2.923,
+   3.093,
+   4.039
+  ],
+  "text": [
+   "There's one hard part.",
+   "Lovable needs to know all about your company.",
+   "What you do, who you help, and how you work.",
+   "Writing all that takes time, and most firms are too busy for it."
+  ]
+ },
+ "s5": {
+  "total": 17.736,
+  "starts": [
+   0,
+   3.428,
+   9.034,
+   11.913
+  ],
+  "lens": [
+   2.978,
+   5.266,
+   2.429,
+   5.824
+  ],
+  "raw": [
+   2.978,
+   5.266,
+   2.429,
+   5.824
+  ],
+  "text": [
+   "That's where ChatGPT comes in, for two reasons.",
+   "One, if you use it every day, chances are it already knows a lot about your firm.",
+   "So it can draft what your website should say.",
+   "Two, planning there can save you some Lovable credits, the balance Lovable uses up as it works."
+  ]
+ },
+ "s6": {
+  "total": 19.065,
+  "starts": [
+   0,
+   4.817,
+   10.005,
+   15.25
+  ],
+  "lens": [
+   4.447,
+   4.728,
+   4.874,
+   3.815
+  ],
+  "raw": [
+   4.447,
+   4.728,
+   4.874,
+   3.815
+  ],
+  "text": [
+   "Paste our detailed prompt, a set of written instructions, into ChatGPT.",
+   "You'll find it in the description, and on the templates page at GrowXQ.com.",
+   "It tells ChatGPT to use what it already knows, and ask you about the rest.",
+   "And it says: don't invent testimonials, numbers or awards."
+  ]
+ },
+ "s7": {
+  "total": 13.659,
+  "starts": [
+   0,
+   4.056,
+   7.018,
+   9.62,
+   12.295
+  ],
+  "lens": [
+   3.606,
+   2.621,
+   2.032,
+   2.226,
+   1.364
+  ],
+  "raw": [
+   3.606,
+   2.621,
+   2.032,
+   2.226,
+   1.364
+  ],
+  "text": [
+   "First it lists what it knows, so correct anything that's wrong.",
+   "Then answer its questions in plain sentences.",
+   "Leave out client names and figures.",
+   "It turns all that into a brief for Lovable.",
+   "Read it before you copy it."
+  ]
+ },
+ "s8": {
+  "total": 20.757,
+  "starts": [
+   0,
+   3.388,
+   6.472,
+   8.437,
+   11.019,
+   12.586,
+   15.9,
+   20.102
+  ],
+  "lens": [
+   3.058,
+   2.754,
+   1.416,
+   2.141,
+   1.237,
+   2.874,
+   3.763,
+   0.655
+  ],
+  "raw": [
+   3.058,
+   2.754,
+   1.416,
+   2.141,
+   1.237,
+   2.874,
+   3.763,
+   0.655
+  ],
+  "text": [
+   "Now open Lovable, and create your account.",
+   "Continue with Google, or just use your email.",
+   "It's a quick, simple step.",
+   "Then paste that brief into the box.",
+   "Seen a website you love?",
+   "Attach a screenshot of it, and ask for that style.",
+   "Tell Lovable not to copy its words, logo or pictures.",
+   "Then send."
+  ]
+ },
+ "s9": {
+  "total": 13.335,
+  "starts": [
+   0,
+   6.004,
+   7.53,
+   11.228
+  ],
+  "lens": [
+   4.534,
+   0.786,
+   3.208,
+   2.107
+  ],
+  "raw": [
+   4.534,
+   0.786,
+   3.208,
+   2.107
+  ],
+  "text": [
+   "Lovable says a first version takes a few minutes, so we've cut the wait.",
+   "Here it is.",
+   "Our services are there, and so is the phone number.",
+   "And you can see the style we asked for."
+  ]
+ },
+ "s10": {
+  "total": 18.425,
+  "starts": [
+   0,
+   1.525,
+   4.828,
+   9.16,
+   12.202,
+   13.555
+  ],
+  "lens": [
+   1.135,
+   2.783,
+   3.552,
+   2.392,
+   0.833,
+   4.871
+  ],
+  "raw": [
+   1.135,
+   2.783,
+   3.552,
+   2.392,
+   0.833,
+   4.871
+  ],
+  "text": [
+   "You'll want changes.",
+   "Type them in the chat box on the left, one at a time.",
+   "We'll ask for a short section called What to bring to your first meeting.",
+   "If it asks you a question, just answer it.",
+   "There it is.",
+   "Then switch to the phone view, because clients will open it on their phones."
+  ]
+ },
+ "s11": {
+  "total": 19.522,
+  "starts": [
+   0,
+   2.846,
+   5.509,
+   9.045,
+   13.682
+  ],
+  "lens": [
+   2.536,
+   2.353,
+   3.116,
+   4.217,
+   5.84
+  ],
+  "raw": [
+   2.536,
+   2.353,
+   3.116,
+   4.217,
+   5.84
+  ],
+  "text": [
+   "Before you publish, read every line.",
+   "Check the names, services and phone number.",
+   "Delete any testimonial or figure you never gave it.",
+   "Send a test message through the contact form, and make sure you can find it.",
+   "Professional bodies have rules for websites, and for advocates they're strict, so check yours first."
+  ]
+ },
+ "s12": {
+  "total": 10.842,
+  "starts": [
+   0,
+   1.097,
+   5.847
+  ],
+  "lens": [
+   0.757,
+   3.84,
+   4.995
+  ],
+  "raw": [
+   0.757,
+   3.84,
+   4.995
+  ],
+  "text": [
+   "Happy with it?",
+   "Press Publish, at the top right, check the address, and confirm.",
+   "Your site is live, on a lovable dot app address anyone with the link can open."
+  ]
+ },
+ "s13": {
+  "total": 13.058,
+  "starts": [
+   0,
+   4.858,
+   8.566
+  ],
+  "lens": [
+   4.288,
+   3.248,
+   4.492
+  ],
+  "raw": [
+   4.288,
+   3.248,
+   4.492
+  ],
+  "text": [
+   "In the next video, we'll finish the setup and give it your own web address.",
+   "Grab the prompt from the description, and build yours.",
+   "Follow GrowXQ for the next lesson, and show us your site in the comments."
+  ]
+ }
+}

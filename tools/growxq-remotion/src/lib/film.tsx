@@ -2,13 +2,17 @@ import React from 'react';
 import { AbsoluteFill, Audio, Composition, Easing, Freeze, Img, Sequence, interpolate, staticFile, useCurrentFrame } from 'remotion';
 import { C, clamp, sans } from './ui';
 import { timeChunks } from './captions.js';
+import { toDesign, toVoice } from './retime';
 
 export const FPS = 30;
 export type VoScene = { total: number; starts: number[]; lens: number[]; text: string[] };
 export type SfxCue = [scene: number, seconds: number, name: string, volume: number];
+export type Change = 'seamless' | 'push' | 'closer';
 export type FilmConfig = {
   /** public/<dir>/vo/vo-timing.json */
   vo: Record<string, VoScene>;
+  /** The timing the scenes and `sfx` were built on, when the voice was recorded again later: pictures and sounds then follow the new voice. */
+  design?: Record<string, VoScene>;
   scenes: React.FC[];
   /** seconds of silence before the voice starts in each scene (breath after the push) */
   pre: number[];
@@ -17,21 +21,44 @@ export type FilmConfig = {
   chapters?: { names: string[]; map: number[] };
   /** 'dark' = ink ground, paper text (default). 'light' = paper ground, ink text. */
   theme?: 'dark' | 'light';
+  /** optional ground colour, overrides the theme's ink or paper */
+  ground?: string;
   /** extra sound-effect cues (scene index, seconds into the scene's voice timeline, file in public/sfx, volume) */
   sfx?: SfxCue[];
+  /** How scenes change (owner, 2026-12-29: mix them, never the same one all the time). One value for the film, or a list: entry n is how scene n opens (entry 0 is ignored).
+   *  'seamless' (default): ground, logo and pills stay; the old visuals leave, the new arrive in the same place.
+   *  'push': the page slides, with a soft swoosh. For a new chapter.   'closer': the old picture moves towards the viewer and the new one follows. For a reveal; once or twice a film.
+   *  List a scene in `cutInto` when its first frame continues the last frame of the scene before. */
+  change?: Change | Change[];
   pushFrames?: number;
+  /** scene indexes (from 0) that open with a straight match cut instead of a scene change */
+  cutInto?: number[];
+  captions?: Record<string, [number, number, string][]>; // word-timed caption lines per scene (vo/captions.json), instead of splitting by length
 };
 
 /**
  * Builds a full film plus one composition per scene (Part1..N). The entry file must call registerRoot(buildFilm(cfg).Root), so a single part can be rendered and reviewed.
- * Scene changes are push slides (no crossfades). Every scene starts `pre` seconds before its voice.
+ * Scene changes are a mix chosen per scene with `change` (no crossfades). Every scene starts `pre` seconds before its voice.
  * Captions are an overlay in their own band; the chapter tracker and logo hide before the end card.
  */
 export function buildFilm(cfg: FilmConfig) {
   const { scenes: SCENES, pre: PRE, tail: TAIL, theme = 'dark' } = cfg;
   const PUSH = cfg.pushFrames ?? 18;
-  const V = Object.values(cfg.vo);
-  const ground = theme === 'dark' ? C.ink : C.paper;
+  const SWAP = 8; // frames for the old visuals to leave, and again for the new to arrive
+  /** how scene n opens; undefined = a straight cut */
+  const opens = (n: number): Change | undefined => {
+    if (n <= 0 || n >= SCENES.length || PUSH === 0 || cfg.cutInto?.includes(n)) return undefined;
+    return (Array.isArray(cfg.change) ? cfg.change[n] : cfg.change) ?? 'seamless';
+  };
+  const V = Object.values(cfg.vo), D = cfg.design ? Object.values(cfg.design) : undefined;
+  const Follow: React.FC<{ i: number; children: React.ReactNode }> = ({ i, children }) => {
+    const f = useCurrentFrame();
+    if (!D) return <>{children}</>;
+    // Remotion stops a clock at the end of the composition, and the design time can run past it: so hold the clock near 0 and shift the scene instead.
+    const g = Math.max(0, toDesign(V[i], D[i], f / FPS) * FPS), whole = Math.floor(g);
+    return <Freeze frame={g - whole}><Sequence from={-whole} layout="none">{children}</Sequence></Freeze>;
+  };
+  const ground = cfg.ground ?? (theme === 'dark' ? C.ink : C.paper);
   const fg = theme === 'dark' ? C.paper : C.ink;
   const logo = theme === 'dark' ? 'growxq-logo-on-dark.svg' : 'growxq-logo-on-light.svg';
   const LEN = V.map((s, i) => Math.round((s.total + TAIL[i] + PRE[i]) * FPS));
@@ -42,13 +69,17 @@ export function buildFilm(cfg: FilmConfig) {
   const Page: React.FC<{ i: number }> = ({ i }) => {
     const f = useCurrentFrame();
     const ease = { ...clamp, easing: Easing.inOut(Easing.cubic) };
-    const inP = i === 0 || PUSH === 0 ? 1 : interpolate(f, [0, PUSH], [0, 1], ease);
-    const outP = i === SCENES.length - 1 || PUSH === 0 ? 0 : interpolate(f, [LEN[i], LEN[i] + PUSH], [0, 1], ease);
+    const inn = opens(i), out = opens(i + 1);
+    const inP = inn === 'push' ? interpolate(f, [0, PUSH], [0, 1], ease) : 1;
+    const outP = out === 'push' ? interpolate(f, [LEN[i], LEN[i] + PUSH], [0, 1], ease) : 0;
+    const a = inn && inn !== 'push' ? interpolate(f, [0, SWAP], [0, 1], clamp) : 1; // arriving
+    const b = out && out !== 'push' ? interpolate(f, [LEN[i] - SWAP - 1, LEN[i] - 1], [0, 1], clamp) : 0; // leaving
+    const size = (inn === 'closer' ? 0.94 + 0.06 * interpolate(f, [0, 20], [0, 1], { ...clamp, easing: Easing.out(Easing.cubic) }) : 1) + (out === 'closer' ? 0.08 * interpolate(f, [LEN[i] - 14, LEN[i] - 1], [0, 1], { ...clamp, easing: Easing.in(Easing.cubic) }) : 0);
     const Scene = SCENES[i];
     const pre = Math.round(PRE[i] * FPS);
     return (
-      <AbsoluteFill style={{ transform: `translateX(${1920 * (1 - inP - outP)}px)` }}>
-        <Sequence from={pre}><Scene /></Sequence>
+      <AbsoluteFill style={{ opacity: a * (1 - b), transform: `translateX(${1920 * (1 - inP - outP)}px) scale(${size})` }}>
+        <Sequence from={pre}><Follow i={i}><Scene /></Follow></Sequence>
         {pre && f < pre ? <Freeze frame={0}><Scene /></Freeze> : null}
       </AbsoluteFill>
     );
@@ -78,7 +109,7 @@ export function buildFilm(cfg: FilmConfig) {
   };
 
   type Cap = [number, number, string];
-  const caps: Cap[][] = V.map((s) => s.text.flatMap((txt, k) => timeChunks(txt, s.starts[k], s.lens[k]) as Cap[]));
+  const caps: Cap[][] = V.map((s, i) => cfg.captions?.[`s${i + 1}`] ?? s.text.flatMap((txt, k) => timeChunks(txt, s.starts[k], s.lens[k]) as Cap[]));
 
   const Captions: React.FC = () => {
     const sec = useCurrentFrame() / FPS;
@@ -97,14 +128,14 @@ export function buildFilm(cfg: FilmConfig) {
   };
 
   const SFX: SfxCue[] = [];
-  SCENES.forEach((_, i) => SFX.push([i, i === 0 ? 0.1 : -0.35, 'whoosh', 0.22]));
-  SFX.push(...(cfg.sfx ?? []));
+  SCENES.forEach((_, i) => { if (opens(i) === 'push') SFX.push([i, 0.12 - PRE[i], 'whoosh', 0.14]); });
+  SFX.push(...(cfg.sfx ?? []).map(([i, t, name, v]): SfxCue => [i, D ? toVoice(V[i], D[i], t) : t, name, v]));
 
   const Film: React.FC<{ only?: number }> = ({ only }) => (
     <AbsoluteFill style={{ background: ground, color: fg }}>
       <Sequence from={only === undefined ? 0 : -START[only]}>
         {SCENES.map((_, i) => (
-          <Sequence key={i} from={START[i]} durationInFrames={LEN[i] + PUSH}><Page i={i} /></Sequence>
+          <Sequence key={i} from={START[i]} durationInFrames={LEN[i] + (opens(i + 1) === 'push' ? PUSH : 0)}><Page i={i} /></Sequence>
         ))}
         <Chrome />
         <Captions />

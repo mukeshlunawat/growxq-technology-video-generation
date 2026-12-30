@@ -1,0 +1,59 @@
+{
+  "title": "GrowXQ - Build a Website with ChatGPT and Lovable",
+  "theme": "light",
+  "pre": [
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3
+  ],
+  "tail": [
+    1.2,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    3.6
+  ],
+  "chapters": {
+    "names": [
+      "Intro",
+      "Why Lovable",
+      "Plan in ChatGPT",
+      "Build",
+      "Go live"
+    ],
+    "map": [
+      0,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4
+    ]
+  },
+  "folder": "Build a Website with ChatGPT and Lovable"
+}

@@ -5,7 +5,7 @@ These skills are installed in the owner's Claude Code (several come from the Edi
 | Moment | Skill | What it must change in the work |
 |---|---|---|
 | Before any animation | `motion-doctrine` (FIRST) | One continuous camera feel across scenes. How you exit decides how you enter (vector law). The film has a current. Cut mid-motion. No crossfades. No idle wobble. Stillness before the climax. |
-| Scene design | `motion-graphics`, `fx` | Kinetic type, count-ups, object choreography. Use their timing and design doctrine, translated into Remotion components (they are HyperFrames-flavoured). |
+| Scene design | `motion-graphics`, `fx` | Keep it calm: rules.md section 5 "Calm channel look" wins over these skills (2026-12-29). Count-ups, object choreography. Use their timing and design doctrine, translated into Remotion components (they are HyperFrames-flavoured). |
 | Scene joins | `cut-the-curve`, `seam-craft` | Velocity-matched seams (zoom-through, waterfall cut, push). Render-correctness at scene boundaries. Their verifier scripts check HyperFrames/GSAP projects; say so if you do not run them. |
 | Screen scenes | `oversized-cursor` | Large macOS-style cursor, off-screen entry, tip-targeting, click tap that ignites the next beat, hide when idle. |
 | Camera | `camera-arc` | Only when a flat clip needs a 3D arc. |

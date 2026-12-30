@@ -2,6 +2,23 @@
 
 One line per change to how videos are made. Owner's words and reasons: `.claude/skills/growxq-video-production/references/feedback-log.md`.
 
+## 2026-12-29: calm channel look
+- Scenes match the published GrowXQ YouTube videos: light, small neat text, subtle motion (rules.md section 5, scene builder and visual QA agents).
+- One part is approved by the owner before the rest are built.
+- Calm but never still: small moves that follow the voice; familiar apps look real; comparisons stated plainly (rules.md section 5).
+- Chapter pills are named to fit each video; stronger hook copywriting pattern (rules.md section 3).
+- Mix the scene changes: in place, slide with a soft swoosh, panel beside, reshape, move closer, each for its job (rules.md section 5; `change` list in `film.tsx`). Older films keep `change: 'push'`.
+- QA cannot pass a film without the voice check: it now runs inside `verify.mjs`, and the QA lead reports its result.
+- House voice speed is 0.9 for the whole film (was 0.88), set when recording; no part may be more than 15% off the film's pace.
+- The voice is never stretched: the 155-165 wpm step is gone, slow sentences are generated again, and `scripts/qa/voice-pace.mjs` checks every sentence (rules.md section 9).
+- Pictures follow a voice that is recorded again later (`design` in `film.tsx`, `lib/retime.ts`).
+- Git ignores videos, images and stills; they go to Google Drive.
+- Kit: `src/lib/soft.tsx` and the new-project template now starts in this look.
+
+## 2026-12-28: catchy hooks, every video
+- Hooks must land a cost, surprise or bold claim in the first 10 words and run about 15 s; a weak hook is a blocking script QA finding (rules.md section 3, voice-script skill, production skill, script writer and script QA agents).
+- Don't explain tools everyone knows, such as ChatGPT; cover one path well.
+
 ## 2026-12-28: production-ready repository
 - Moved to the owner's private repo `shreyansmaloo/growxq-technology-video-generation` ("GrowXQ Technology Video Generation").
 - Standard folders: `tools/`, `brand/`, `docs/`; `output/`, `footage/`, `reference/` are git-ignored working folders. Keys in the git-ignored `.env` in the project folder.
