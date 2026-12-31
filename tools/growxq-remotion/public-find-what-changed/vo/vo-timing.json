@@ -1,0 +1,86 @@
+{
+ "s1": {
+  "total": 13.884,
+  "starts": [
+   0,
+   3.814,
+   8.676
+  ],
+  "lens": [
+   3.314,
+   4.261,
+   5.209
+  ],
+  "raw": [
+   2.983,
+   3.835,
+   4.688
+  ],
+  "text": [
+   "Hook: a familiar problem in plain words.",
+   "One belief-breaking line that makes the viewer lean in.",
+   "Then the turn: it does not have to be this way."
+  ]
+ },
+ "s2": {
+  "total": 6.756,
+  "starts": [
+   0,
+   3.441
+  ],
+  "lens": [
+   2.841,
+   3.314
+  ],
+  "raw": [
+   2.557,
+   2.983
+  ],
+  "text": [
+   "What it is, in everyday language.",
+   "What is different from what you know."
+  ]
+ },
+ "s3": {
+  "total": 6.282,
+  "starts": [
+   0,
+   3.441
+  ],
+  "lens": [
+   2.841,
+   2.841
+  ],
+  "raw": [
+   2.557,
+   2.557
+  ],
+  "text": [
+   "How to start, in one step.",
+   "The one running example, worked through."
+  ]
+ },
+ "s4": {
+  "total": 11.617,
+  "starts": [
+   0,
+   3.914,
+   8.776
+  ],
+  "lens": [
+   3.314,
+   4.261,
+   2.841
+  ],
+  "raw": [
+   2.983,
+   3.835,
+   2.557
+  ],
+  "text": [
+   "The honest part: what to check yourself.",
+   "Pick one task this week, and try it once.",
+   "Follow GrowXQ for the next lesson."
+  ]
+ }
+}
