@@ -2,6 +2,10 @@
 
 One line per change to how videos are made. Owner's words and reasons: `.claude/skills/growxq-video-production/references/feedback-log.md`.
 
+## Unreleased
+- Added a team Telegram relay and local Claude Code runner for shared video checkpoint answers. Setup: `docs/TELEGRAM.md`.
+- Tracker sheet updates directly through an Apps Script web app (`tools/tracker/tracker.gs`, `track.mjs`); the Sheets connector is the fallback.
+
 ## 2026-12-30: captions never over 44 characters
 - `src/lib/captions.js` now splits the last piece of a long sentence too, on screen and in the SRT.
 

@@ -66,7 +66,22 @@ if (audition) {
 const slugFile = path.join(GO_DIR, `${slug}.json`);
 let rec = readJson(slugFile);
 if (pending && (!rec || pending.at > rec.at)) { rec = { ...pending, slug }; writeJson(slugFile, rec); fs.rmSync(pendingFile, { force: true }); }
-if (!rec) deny(`${kind} for "${slug}" needs the owner's GO. Show the pre-go package (research, hooks, script and storyboard in one table) and STOP until the owner replies GO.`);
+const telegramSession = process.env.GROWXQ_TELEGRAM_SESSION;
+const telegramPending = telegramSession ? readJson(path.join(STATE, 'telegram', `${telegramSession}.json`)) : null;
+if (telegramPending?.slug === slug && telegramPending.status !== 'done') {
+  if (telegramPending.stage === 'pre-go' && rec?.request !== telegramPending.id)
+    deny(`Wait for a GO on the current pre-go Telegram request for "${slug}".`);
+  if (telegramPending.stage === 'parts' && kind === 'assembly' && rec?.request !== telegramPending.id)
+    deny(`Wait for a GO on the current parts Telegram request for "${slug}".`);
+}
+if (!rec) deny(`${kind} for "${slug}" needs a GO. Show the pre-go package (research, hooks, script and storyboard in one table) and wait for an authorized team reply.`);
+
+// Telegram-run sessions must also have an explicit stills review before part rendering.
+if ((kind === 'rendering parts' || kind === 'rendering') && process.env.GROWXQ_TELEGRAM_SESSION) {
+  const stills = readJson(path.join(STATE, 'telegram-approvals', `${slug}-stills.json`));
+  if (!stills || telegramPending?.slug === slug && telegramPending.stage === 'stills' && telegramPending.status !== 'done' && stills.request !== telegramPending.id)
+    deny(`Part rendering for "${slug}" needs the team's approval of the current scene stills in Telegram.`);
+}
 
 if (kind === 'assembly' && !rec.endToEnd) {
   let newest = 0, partsDir = '';
@@ -75,6 +90,6 @@ if (kind === 'assembly' && !rec.endToEnd) {
     partsDir = path.join(projectPaths(slug).final, 'Parts');
     for (const f of fs.readdirSync(partsDir)) if (/\.mp4$/.test(f)) newest = Math.max(newest, fs.statSync(path.join(partsDir, f)).mtimeMs);
   } catch { /* no parts yet: parts.mjs reports the missing files itself */ }
-  if (newest > rec.at) deny(`Assembly joins the film, which needs the owner's GO after they reviewed the latest parts (newest part in ${partsDir} is newer than the last GO). Send the parts for review and wait for GO.`);
+  if (newest > rec.at) deny(`Assembly joins the film, which needs a GO after the team reviewed the latest parts (newest part in ${partsDir} is newer than the last GO). Send the parts for review and wait for GO.`);
 }
 process.exit(0);

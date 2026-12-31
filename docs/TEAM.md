@@ -16,6 +16,7 @@ This is the page for a teammate who will make GrowXQ videos with Claude Code. Th
 4. Voice key: open `.env` in a text editor and paste the Smallest.ai key after `SMALLEST_API_KEY=`. Get it from the owner, or create one at https://app.smallest.ai/dashboard/api-keys. Never paste a key in a chat, never commit it. (From 1 January 2027 the company account's key replaces the individual one: just replace the line.)
 5. Drive: in Drive on the web, right-click **Technology** > Organize > **Add shortcut** > My Drive. Drive for desktop then syncs it, and the engine finds `Technology/Videos` by itself.
 6. In Claude Code (opened in the repo folder), connect the Google Drive and Google Sheets connectors so the manager can update the tracker.
+7. For team replies through Telegram, follow `docs/TELEGRAM.md` and add the relay URL and key to your local `.env`.
 
 ## 2. Making a video
 1. Add the topic as a new row in the **GrowXQ video tracker** sheet (in Technology): Status "To do", a Priority.
@@ -26,6 +27,8 @@ This is the page for a teammate who will make GrowXQ videos with Claude Code. Th
 6. Claude delivers the final film, SRT, thumbnail and `Packaging.md` (titles, SEO description, tags) to the video's Drive folder and marks the tracker row "Delivered". Nothing is published: you upload to YouTube yourself.
 
 Only a message you type yourself counts as GO: just "GO", or a message that starts with "GO". "cancel GO" takes back an unused GO.
+
+For team Telegram mode, start the video with `node scripts/telegram-session.mjs "topic"` from `tools/growxq-remotion`. The bot posts each review request to the team group and opted-in private chats. Any current group member can reply to the request; the local runner resumes that video session. See `docs/TELEGRAM.md`. Keep the runner and computer online.
 
 ## 3. Good to know
 - Status lines: Claude says what is done, running and next before every long step. The tracker shows every video's stage at a glance.

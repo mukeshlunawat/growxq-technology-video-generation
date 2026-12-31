@@ -10,6 +10,8 @@ Make GrowXQ learning videos (2.5-3 minutes for a simple topic, 1920x1080, 30 fps
    cd growxq-technology-video-generation
    ```
 3. Run `bash setup.sh` (macOS/Linux) or, on Windows, double-click `setup.cmd` (or run `setup.cmd` in a Command Prompt). It pulls the large files, installs the Remotion engine, the video-shotcraft template, HyperFrames and earshot, and creates your keys file.
+
+For team review through Telegram, set up the dedicated bot and relay, then start a video through the local runner. See [docs/TELEGRAM.md](docs/TELEGRAM.md).
 4. Put your keys in the `.env` file in the project folder (setup creates it from `.env.example`; it is git-ignored, so it never goes to GitHub). Never paste keys in chat:
    ```
    SMALLEST_API_KEY=...   # house voice: Smallest.ai, voice "reva"
