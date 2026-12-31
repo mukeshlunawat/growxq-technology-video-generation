@@ -1,0 +1,58 @@
+{
+  "title": "GrowXQ - How to Build a Chrome Extension",
+  "theme": "light",
+  "pre": [
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3
+  ],
+  "tail": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    1.2,
+    1.2,
+    0.5,
+    1.1,
+    0.5,
+    0.5,
+    0.5,
+    3.6
+  ],
+  "chapters": {
+    "names": [
+      "The small job",
+      "What it is",
+      "Build it",
+      "Use and change",
+      "Before you trust it",
+      "Make your own",
+      "Share it"
+    ],
+    "map": [
+      0,
+      1,
+      2,
+      2,
+      2,
+      3,
+      3,
+      4,
+      4,
+      4,
+      5,
+      6
+    ]
+  },
+  "folder": "How to Build a Chrome Extension"
+}

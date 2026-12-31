@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const steps = [
   ['GO gate hook', 'node', [path.join(ROOT, 'tests', 'gate.test.mjs')], ROOT],
+  ['GO from Telegram', 'node', [path.join(ROOT, 'tests', 'telegram-go.test.mjs')], ROOT],
   ['keys and git guard hook', 'node', [path.join(ROOT, 'tests', 'guard.test.mjs')], ROOT],
   ['tracker and Stop hook', 'node', [path.join(ROOT, 'tests', 'tracker.test.mjs')], ROOT],
   ['Telegram relay', 'node', [path.join(ROOT, 'tests', 'telegram.test.mjs')], ROOT],

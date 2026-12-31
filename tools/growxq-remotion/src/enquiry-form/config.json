@@ -1,0 +1,48 @@
+{
+ "title": "GrowXQ - Make Your Website Enquiry Form Work",
+ "theme": "light",
+ "pre": [
+  0.2,
+  0.4,
+  0.4,
+  0.4,
+  0.4,
+  0.4,
+  0.4,
+  0.4,
+  0.4
+ ],
+ "tail": [
+  0.8,
+  0.8,
+  0.8,
+  1.4,
+  1.4,
+  0.8,
+  0.8,
+  0.8,
+  3.6
+ ],
+ "chapters": {
+  "names": [
+   "Lost enquiry",
+   "Why it broke",
+   "The plan",
+   "Set it up",
+   "Test it",
+   "Stay safe"
+  ],
+  "map": [
+   0,
+   1,
+   2,
+   3,
+   3,
+   3,
+   4,
+   5,
+   5
+  ]
+ },
+ "folder": "Make Your Website Enquiry Form Work"
+}

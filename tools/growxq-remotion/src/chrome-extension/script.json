@@ -1,0 +1,176 @@
+{
+ "provider": "smallest",
+ "voice": "reva",
+ "speed": 0.88,
+ "pace": 0.9,
+ "scenes": [
+  {
+   "gap": [
+    0.4,
+    0.4,
+    0.5
+   ],
+   "sentences": [
+    "One website gives you the same boring job, every visit.",
+    "You copy the table, paste it into Excel, and fix the numbers.",
+    "Now picture a small assistant in your browser, doing it when you press a button.",
+    "You can build it yourself, with no code."
+   ]
+  },
+  {
+   "gap": [
+    0.35,
+    0.4,
+    0.6,
+    0.4
+   ],
+   "sentences": [
+    "It's called a Chrome extension.",
+    "Think of it as your own shortcut, for a browser job you keep repeating.",
+    "Your extensions sit here, behind the puzzle piece, next to the address bar.",
+    "Ours takes a table from a web page, and saves a clean file for Excel.",
+    "It's for pages with no download button."
+   ]
+  },
+  {
+   "gap": [
+    0.4,
+    0.3,
+    0.3,
+    0.45,
+    0.45,
+    0.45
+   ],
+   "sentences": [
+    "Open the AI chat you already use, and explain the job.",
+    "Say which table you want, and that the file must open cleanly in Excel.",
+    "Excel turns any digit after the fifteenth into a zero.",
+    "So ask for long numbers to stay whole.",
+    "Then two rules for the tool: it works only when you click, and sends nothing anywhere.",
+    "Give it made-up sample rows, never client data.",
+    "The full wording is in the description."
+   ]
+  },
+  {
+   "gap": [
+    0.4,
+    0.4,
+    0.45
+   ],
+   "sentences": [
+    "You get four small files, and you don't have to read the code.",
+    "This one's the ID card, which says what the tool may do.",
+    "The other three make the little window and do the saving.",
+    "Save all four into one new folder, keep their names exactly, and don't move that folder afterwards."
+   ]
+  },
+  {
+   "gap": [
+    0.4,
+    0.3,
+    0.45,
+    0.45
+   ],
+   "sentences": [
+    "In Chrome, open the three-dot menu, Extensions, then Manage extensions.",
+    "Turn on Developer mode, and keep it on.",
+    "It lets you use a tool you made yourself.",
+    "Now click Load unpacked, which just means, load it from a folder.",
+    "Choose yours, and your tool appears."
+   ]
+  },
+  {
+   "gap": [
+    0.4,
+    0.5,
+    0.3,
+    0.4
+   ],
+   "sentences": [
+    "Click the puzzle piece, and pin your tool.",
+    "Open the statement in Chrome, click the icon, and press Save this table.",
+    "Now open the downloaded file in Excel.",
+    "Every digit is there, and the amounts add up.",
+    "Then save it as an Excel workbook, so it stays that way."
+   ]
+  },
+  {
+   "gap": [
+    0.3,
+    0.4,
+    0.4,
+    0.4
+   ],
+   "sentences": [
+    "Now change the tool.",
+    "Ask the AI to also show the number of rows, and the totals.",
+    "Save the new files over the old ones, and click this round arrow to reload the tool.",
+    "Reload the statement page, save again, and there they are: ten rows, and both totals.",
+    "If it breaks, tell the AI what you saw, and reload its fix."
+   ]
+  },
+  {
+   "gap": [
+    0.4
+   ],
+   "sentences": [
+    "So what can the tool see?",
+    "Only the tab where you click its icon."
+   ]
+  },
+  {
+   "gap": [
+    0.3,
+    0.4,
+    0.3,
+    0.4,
+    0.4
+   ],
+   "sentences": [
+    "Now the catch.",
+    "It saves only what's on the page.",
+    "If the statement runs over five pages, you save five times, and get five files.",
+    "So join all five, and check both totals against the statement's summary.",
+    "Ours can't read a PDF, and some websites won't work with it.",
+    "And if a number is wrong on the page, it's wrong in your file too."
+   ]
+  },
+  {
+   "gap": [
+    0.4
+   ],
+   "sentences": [
+    "Before client work, ask your IT team to check what it reads and sends.",
+    "And don't load a folder someone sends you, unless your IT team has checked it."
+   ]
+  },
+  {
+   "gap": [
+    0.4,
+    0.4,
+    0.4,
+    0.45
+   ],
+   "sentences": [
+    "The same kind of shortcut works for many repeated jobs in your browser.",
+    "Hiring? Make a tool that highlights the skills you need on an application page.",
+    "Need lots of pictures from one web page? Make one that saves them together.",
+    "Checking invoices? Make one that marks repeated numbers.",
+    "There may be a ready-made tool already, but yours follows your own rules."
+   ]
+  },
+  {
+   "gap": [
+    0.4,
+    0.45,
+    0.5
+   ],
+   "sentences": [
+    "If your team needs your tool too, ask your IT team to help you share it.",
+    "And if it solves a bigger problem, you can publish it on Google's Chrome Web Store after it passes Google's review.",
+    "But start with one small job you still do by hand.",
+    "Follow GrowXQ for the next lesson."
+   ]
+  }
+ ]
+}

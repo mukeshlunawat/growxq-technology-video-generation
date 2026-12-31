@@ -1,0 +1,301 @@
+{
+ "s1": {
+  "total": 16.664,
+  "starts": [
+   0,
+   2.963,
+   6.126,
+   8.215,
+   12.674
+  ],
+  "lens": [
+   2.563,
+   2.762,
+   1.689,
+   4.059,
+   3.991
+  ],
+  "raw": [
+   2.307,
+   2.486,
+   1.52,
+   3.653,
+   3.592
+  ],
+  "text": [
+   "A new client wrote to your firm.",
+   "Your website said, sorry, not sent.",
+   "They may never try again.",
+   "Ours did that too, after we moved our website in part two.",
+   "We promised to fix it, so let's get your enquiries reaching you."
+  ]
+ },
+ "s2": {
+  "total": 18.943,
+  "starts": [
+   0,
+   6.137,
+   9.986,
+   14.95
+  ],
+  "lens": [
+   5.737,
+   3.449,
+   4.564,
+   3.994
+  ],
+  "raw": [
+   5.163,
+   3.104,
+   4.108,
+   3.594
+  ],
+  "text": [
+   "Think of your form as an office helper, who files each message in a locked drawer.",
+   "When we moved the website, the helper came with us.",
+   "But the key to the drawer stayed with Lovable, where we built the site.",
+   "So the helper had messages, and nowhere to put them."
+  ]
+ },
+ "s3": {
+  "total": 20.834,
+  "starts": [
+   0,
+   4.426,
+   8.886,
+   12.649,
+   16.803
+  ],
+  "lens": [
+   4.026,
+   4.06,
+   3.362,
+   3.755,
+   4.031
+  ],
+  "raw": [
+   3.623,
+   3.654,
+   3.026,
+   3.379,
+   3.628
+  ],
+  "text": [
+   "The fix is a new drawer, one that you own.",
+   "Each enquiry lands in a Google Sheet, in your own account.",
+   "You get an email, and the visitor gets a short reply.",
+   "It's six steps, for a website made in Lovable.",
+   "Our example is Neemstone, a made-up tax practice."
+  ]
+ },
+ "s4": {
+  "total": 30.483,
+  "starts": [
+   0,
+   3.768,
+   9.641,
+   14.952,
+   18.738,
+   24.015,
+   29.639
+  ],
+  "lens": [
+   2.868,
+   4.873,
+   4.311,
+   3.286,
+   4.277,
+   4.224,
+   0.844
+  ],
+  "raw": [
+   2.581,
+   4.386,
+   3.88,
+   2.957,
+   3.85,
+   3.802,
+   0.76
+  ],
+  "text": [
+   "Step one. Make a new Google Sheet.",
+   "Give it four headings: date, name, email and message.",
+   "Step two. Click Extensions, then Apps Script.",
+   "A script is a set of written instructions for your Sheet.",
+   "Clear the page, and paste ours from the link in the description.",
+   "Type your alert email and your firm's name between the quote marks.",
+   "Then save."
+  ]
+ },
+ "s5": {
+  "total": 38.879,
+  "starts": [
+   0,
+   4.39,
+   8.669,
+   12.999,
+   15.691,
+   20.709,
+   24.246,
+   27.883,
+   32.591,
+   36.901
+  ],
+  "lens": [
+   3.39,
+   3.279,
+   3.83,
+   1.691,
+   3.918,
+   2.337,
+   3.037,
+   3.708,
+   3.01,
+   1.978
+  ],
+  "raw": [
+   3.051,
+   2.951,
+   3.447,
+   1.522,
+   3.527,
+   2.103,
+   2.733,
+   3.337,
+   2.709,
+   1.78
+  ],
+  "text": [
+   "Step three. Click Deploy, then New deployment.",
+   "Next, click the gear, and choose Web app.",
+   "That gives the script a web address your form can reach.",
+   "Set Execute as to Me.",
+   "Set access to Anyone, because your visitors won't sign in.",
+   "Click Deploy, then Authorize access.",
+   "Google may warn you it hasn't verified this app.",
+   "If you trust the script you pasted, click the Go to link.",
+   "Tick both boxes, and press Continue.",
+   "Now copy the web app address."
+  ]
+ },
+ "s6": {
+  "total": 22.426,
+  "starts": [
+   0,
+   6.936,
+   11.129,
+   14.025,
+   16.824
+  ],
+  "lens": [
+   6.536,
+   3.793,
+   2.496,
+   2.399,
+   5.602
+  ],
+  "raw": [
+   5.882,
+   3.414,
+   2.246,
+   2.159,
+   5.041
+  ],
+  "text": [
+   "Step four. In Lovable, paste our request from the description, with your new address in it.",
+   "It sends the form there, and leaves the design alone.",
+   "Step five. Put the change live.",
+   "On Lovable, click Publish.",
+   "If your site's on Hostinger, download the ZIP from GitHub again, then Redeploy."
+  ]
+ },
+ "s7": {
+  "total": 18.073,
+  "starts": [
+   0,
+   4.946,
+   8.571,
+   10.73,
+   13.461
+  ],
+  "lens": [
+   4.546,
+   3.225,
+   1.759,
+   2.331,
+   4.612
+  ],
+  "raw": [
+   4.092,
+   2.902,
+   1.583,
+   2.098,
+   4.151
+  ],
+  "text": [
+   "Step six. Test it from your phone, with another email address.",
+   "Press Send, then check three places.",
+   "The enquiry is in the Sheet.",
+   "The alert is in your inbox.",
+   "And the visitor has a reply. If an email's missing, check spam."
+  ]
+ },
+ "s8": {
+  "total": 27.311,
+  "starts": [
+   0,
+   3.104,
+   8.678,
+   14.978,
+   20.339,
+   23.183
+  ],
+  "lens": [
+   2.704,
+   5.173,
+   5.9,
+   4.962,
+   2.444,
+   4.128
+  ],
+  "raw": [
+   2.434,
+   4.656,
+   5.31,
+   4.466,
+   2.199,
+   3.716
+  ],
+  "text": [
+   "Bots can misuse an open form.",
+   "Ours stops only simple ones, so get help adding a robot check.",
+   "The reply is just a receipt. It isn't advice, and it doesn't make anyone a client.",
+   "Ask only for a name, email and message, and keep the Sheet private.",
+   "Check your professional body's website rules.",
+   "Don't want to paste a script? Google Forms does most of this."
+  ]
+ },
+ "s9": {
+  "total": 10.295,
+  "starts": [
+   0,
+   3.807,
+   7.818
+  ],
+  "lens": [
+   3.407,
+   3.611,
+   2.477
+  ],
+  "raw": [
+   3.066,
+   3.25,
+   2.229
+  ],
+  "text": [
+   "A form on your website is a promise to answer.",
+   "So test yours this week, and see if the message reaches you.",
+   "Follow GrowXQ for the next lesson."
+  ]
+ }
+}

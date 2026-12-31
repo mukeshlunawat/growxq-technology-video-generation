@@ -3,6 +3,9 @@
 One line per change to how videos are made. Owner's words and reasons: `.claude/skills/growxq-video-production/references/feedback-log.md`.
 
 ## Unreleased
+- Screen speed: clicks and typing never play over 1.5x, one or two actions per sentence (rules.md section 7, `scripts/qa/screen-speed.mjs`).
+- A GO sent to the owner's own Telegram bot counts like one typed on the Mac, and "cancel GO" works there too (rules.md section 2, `guard.mjs`, `tests/telegram-go.test.mjs`).
+- Realistic made-up HTML pages, captured in a real browser, come before drawn illustrations (owner, 2026-12-31).
 - Added a team Telegram relay and local Claude Code runner for shared video checkpoint answers. Setup: `docs/TELEGRAM.md`.
 - Tracker sheet updates directly through an Apps Script web app (`tools/tracker/tracker.gs`, `track.mjs`); the Sheets connector is the fallback.
 

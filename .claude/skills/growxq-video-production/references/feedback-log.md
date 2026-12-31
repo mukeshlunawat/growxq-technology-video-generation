@@ -75,3 +75,14 @@ Add a line whenever the owner or team gives a correction or approval. Keep the d
 - Computer use (built into the Claude desktop app) grants the Claude app itself only tier "read": screenshots, no clicks or typing, and no scripted workaround (cliclick, AppleScript) is allowed, even with the owner's OK.
 - Planning rule: features that exist only in the Claude desktop app (quick write, Cowork, desktop settings) need the owner to make the clicks while Claude records; mark those shots "local, owner clicks" in the pre-go table. Web tools (own automated browser) and other desktop apps (full tier) Claude can drive alone. Dictation always needs the owner's voice.
 - macOS 27: ffmpeg avfoundation screen capture and `screencapture -v` fail; use the ScreenCaptureKit recorder (`footage/<slug>/tools/qw-rec`, video only). Screen Recording and Input Monitoring must be granted to the app hosting the session (VS Code), then restart it.
+
+## 2026-12-31 How to Build a Chrome Extension
+- Owner on version 1: the example "does not give much", "so let's discuss better idea for finance and tax people". Applied: web table to Excel replaced the GSTIN checker.
+- Owner: "But why we have illustrative scene can't we have html look alike like real pages". Applied: made-up bank, shop, invoice and application pages in HTML, captured in a real browser.
+- Owner's hook idea: "have you ever felt that you had a small assistant to do a small job every time you visit a particular website". Applied without the banned "Have you ever" opening.
+
+## 2026-12-31 GO from Telegram
+- Owner: "giving GO. It is becoming a very challenging task and a bottleneck in my whole process ... when I am connecting to Telegram, I would rather suggest that a GO in Telegram itself should be accepted as a GO." Cause: the same chat was open in two windows, only a GO typed on the Mac counted, and it often went to the wrong window. Fix: rules section 2 "GO from the owner's Telegram"; the guard now accepts a GO sent to the owner's own bot.
+
+## 2026-12-31 Enquiry form video: screen speed
+- Owner: "a few parts of it, like part 4 and part 5, were too fast. Are we making sure that we're making it at the best speed?" Cause: takes were sped up to 3.3x to fit crowded sentences, and only the voice pace was checked. Fix: sentences split, about 1 s after each step, clicks and typing at most 1.5x; rules section 7 "Screen speed" and `scripts/qa/screen-speed.mjs`.

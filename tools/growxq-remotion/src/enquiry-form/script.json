@@ -1,0 +1,153 @@
+{
+ "provider": "smallest",
+ "voice": "reva",
+ "speed": 0.88,
+ "pace": 0.9,
+ "scenes": [
+  {
+   "gap": [
+    0.4,
+    0.4,
+    0.4,
+    0.4
+   ],
+   "sentences": [
+    "A new client wrote to your firm.",
+    "Your website said, sorry, not sent.",
+    "They may never try again.",
+    "Ours did that too, after we moved our website in part two.",
+    "We promised to fix it, so let's get your enquiries reaching you."
+   ]
+  },
+  {
+   "gap": [
+    0.4,
+    0.4,
+    0.4
+   ],
+   "sentences": [
+    "Think of your form as an office helper, who files each message in a locked drawer.",
+    "When we moved the website, the helper came with us.",
+    "But the key to the drawer stayed with Lovable, where we built the site.",
+    "So the helper had messages, and nowhere to put them."
+   ]
+  },
+  {
+   "gap": [
+    0.4,
+    0.4,
+    0.4,
+    0.4
+   ],
+   "sentences": [
+    "The fix is a new drawer, one that you own.",
+    "Each enquiry lands in a Google Sheet, in your own account.",
+    "You get an email, and the visitor gets a short reply.",
+    "It's six steps, for a website made in Lovable.",
+    "Our example is Neemstone, a made-up tax practice."
+   ]
+  },
+  {
+   "gap": [
+    0.9,
+    1.0,
+    1.0,
+    0.5,
+    1.0,
+    1.4
+   ],
+   "sentences": [
+    "Step one. Make a new Google Sheet.",
+    "Give it four headings: date, name, email and message.",
+    "Step two. Click Extensions, then Apps Script.",
+    "A script is a set of written instructions for your Sheet.",
+    "Clear the page, and paste ours from the link in the description.",
+    "Type your alert email and your firm's name between the quote marks.",
+    "Then save."
+   ]
+  },
+  {
+   "gap": [
+    1.0,
+    1.0,
+    0.5,
+    1.0,
+    1.1,
+    1.2,
+    0.6,
+    1.0,
+    1.3
+   ],
+   "sentences": [
+    "Step three. Click Deploy, then New deployment.",
+    "Next, click the gear, and choose Web app.",
+    "That gives the script a web address your form can reach.",
+    "Set Execute as to Me.",
+    "Set access to Anyone, because your visitors won't sign in.",
+    "Click Deploy, then Authorize access.",
+    "Google may warn you it hasn't verified this app.",
+    "If you trust the script you pasted, click the Go to link.",
+    "Tick both boxes, and press Continue.",
+    "Now copy the web app address."
+   ]
+  },
+  {
+   "gap": [
+    0.4,
+    0.4,
+    0.4,
+    0.4
+   ],
+   "sentences": [
+    "Step four. In Lovable, paste our request from the description, with your new address in it.",
+    "It sends the form there, and leaves the design alone.",
+    "Step five. Put the change live.",
+    "On Lovable, click Publish.",
+    "If your site's on Hostinger, download the ZIP from GitHub again, then Redeploy."
+   ]
+  },
+  {
+   "gap": [
+    0.4,
+    0.4,
+    0.4,
+    0.4
+   ],
+   "sentences": [
+    "Step six. Test it from your phone, with another email address.",
+    "Press Send, then check three places.",
+    "The enquiry is in the Sheet.",
+    "The alert is in your inbox.",
+    "And the visitor has a reply. If an email's missing, check spam."
+   ]
+  },
+  {
+   "gap": [
+    0.4,
+    0.4,
+    0.4,
+    0.4,
+    0.4
+   ],
+   "sentences": [
+    "Bots can misuse an open form.",
+    "Ours stops only simple ones, so get help adding a robot check.",
+    "The reply is just a receipt. It isn't advice, and it doesn't make anyone a client.",
+    "Ask only for a name, email and message, and keep the Sheet private.",
+    "Check your professional body's website rules.",
+    "Don't want to paste a script? Google Forms does most of this."
+   ]
+  },
+  {
+   "gap": [
+    0.4,
+    0.4
+   ],
+   "sentences": [
+    "A form on your website is a promise to answer.",
+    "So test yours this week, and see if the message reaches you.",
+    "Follow GrowXQ for the next lesson."
+   ]
+  }
+ ]
+}

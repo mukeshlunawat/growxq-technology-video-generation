@@ -24,6 +24,8 @@ export type FilmConfig = {
   /** optional ground colour, overrides the theme's ink or paper */
   ground?: string;
   /** extra sound-effect cues (scene index, seconds into the scene's voice timeline, file in public/sfx, volume) */
+  /** swoosh level on a slide change (default 0.14) */
+  whoosh?: number;
   sfx?: SfxCue[];
   /** How scenes change (owner, 2026-12-29: mix them, never the same one all the time). One value for the film, or a list: entry n is how scene n opens (entry 0 is ignored).
    *  'seamless' (default): ground, logo and pills stay; the old visuals leave, the new arrive in the same place.
@@ -128,7 +130,7 @@ export function buildFilm(cfg: FilmConfig) {
   };
 
   const SFX: SfxCue[] = [];
-  SCENES.forEach((_, i) => { if (opens(i) === 'push') SFX.push([i, 0.12 - PRE[i], 'whoosh', 0.14]); });
+  SCENES.forEach((_, i) => { if (opens(i) === 'push') SFX.push([i, 0.12 - PRE[i], 'whoosh', cfg.whoosh ?? 0.14]); });
   SFX.push(...(cfg.sfx ?? []).map(([i, t, name, v]): SfxCue => [i, D ? toVoice(V[i], D[i], t) : t, name, v]));
 
   const Film: React.FC<{ only?: number }> = ({ only }) => (

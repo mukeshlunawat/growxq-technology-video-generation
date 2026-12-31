@@ -1,0 +1,526 @@
+{
+ "s1": [
+  [
+   0,
+   3.517,
+   "One website gives you the same boring job,"
+  ],
+  [
+   3.537,
+   4.468,
+   "every visit."
+  ],
+  [
+   4.868,
+   8.282,
+   "You copy the table, paste it into Excel,"
+  ],
+  [
+   8.302,
+   9.865,
+   "and fix the numbers."
+  ],
+  [
+   10.265,
+   12.566,
+   "Now picture a small assistant in your"
+  ],
+  [
+   12.566,
+   15.177,
+   "browser, doing it when you press a button."
+  ],
+  [
+   15.677,
+   18.421,
+   "You can build it yourself, with no code."
+  ]
+ ],
+ "s2": [
+  [
+   0,
+   1.71,
+   "It's called a Chrome extension."
+  ],
+  [
+   2.06,
+   4.37,
+   "Think of it as your own shortcut,"
+  ],
+  [
+   4.39,
+   6.757,
+   "for a browser job you keep repeating."
+  ],
+  [
+   7.157,
+   9.088,
+   "Your extensions sit here,"
+  ],
+  [
+   9.108,
+   11.039,
+   "behind the puzzle piece,"
+  ],
+  [
+   11.059,
+   12.547,
+   "next to the address bar."
+  ],
+  [
+   13.147,
+   15.651,
+   "Ours takes a table from a web page,"
+  ],
+  [
+   15.671,
+   18.05,
+   "and saves a clean file for Excel."
+  ],
+  [
+   18.45,
+   20.545,
+   "It's for pages with no download button."
+  ]
+ ],
+ "s3": [
+  [
+   0,
+   2.704,
+   "Open the AI chat you already use,"
+  ],
+  [
+   2.724,
+   3.992,
+   "and explain the job."
+  ],
+  [
+   4.392,
+   6.367,
+   "Say which table you want,"
+  ],
+  [
+   6.387,
+   7.694,
+   "and that the file must"
+  ],
+  [
+   7.694,
+   9.239,
+   "open cleanly in Excel."
+  ],
+  [
+   9.539,
+   12.152,
+   "Excel turns any digit after"
+  ],
+  [
+   12.152,
+   14.669,
+   "the fifteenth into a zero."
+  ],
+  [
+   14.969,
+   18.256,
+   "So ask for long numbers to stay whole."
+  ],
+  [
+   18.706,
+   20.953,
+   "Then two rules for the tool:"
+  ],
+  [
+   20.973,
+   23.197,
+   "it works only when you click,"
+  ],
+  [
+   23.217,
+   24.928,
+   "and sends nothing anywhere."
+  ],
+  [
+   25.378,
+   27.391,
+   "Give it made-up sample rows,"
+  ],
+  [
+   27.411,
+   28.699,
+   "never client data."
+  ],
+  [
+   29.149,
+   31.463,
+   "The full wording is in the description."
+  ]
+ ],
+ "s4": [
+  [
+   0,
+   1.691,
+   "You get four small files,"
+  ],
+  [
+   1.691,
+   4.127,
+   "and you don't have to read the code."
+  ],
+  [
+   4.527,
+   6.693,
+   "This one's the ID card,"
+  ],
+  [
+   6.713,
+   8.714,
+   "which says what the tool may do."
+  ],
+  [
+   9.114,
+   11.173,
+   "The other three make the little"
+  ],
+  [
+   11.173,
+   12.834,
+   "window and do the saving."
+  ],
+  [
+   13.284,
+   16.035,
+   "Save all four into one new folder,"
+  ],
+  [
+   16.055,
+   17.666,
+   "keep their names exactly,"
+  ],
+  [
+   17.666,
+   20.489,
+   "and don't move that folder afterwards."
+  ]
+ ],
+ "s5": [
+  [
+   0,
+   2.781,
+   "In Chrome, open the three-dot menu,"
+  ],
+  [
+   2.801,
+   5.559,
+   "Extensions, then Manage extensions."
+  ],
+  [
+   5.959,
+   8.879,
+   "Turn on Developer mode, and keep it on."
+  ],
+  [
+   9.179,
+   12.093,
+   "It lets you use a tool you made yourself."
+  ],
+  [
+   12.543,
+   14.467,
+   "Now click Load unpacked,"
+  ],
+  [
+   14.487,
+   17.229,
+   "which just means, load it from a folder."
+  ],
+  [
+   17.679,
+   20.1,
+   "Choose yours, and your tool appears."
+  ]
+ ],
+ "s6": [
+  [
+   0,
+   2.418,
+   "Click the puzzle piece, and pin your tool."
+  ],
+  [
+   2.818,
+   4.886,
+   "Open the statement in Chrome,"
+  ],
+  [
+   4.906,
+   7.377,
+   "click the icon, and press Save this table."
+  ],
+  [
+   7.878,
+   10.546,
+   "Now open the downloaded file in Excel."
+  ],
+  [
+   10.846,
+   12.759,
+   "Every digit is there,"
+  ],
+  [
+   12.779,
+   14.136,
+   "and the amounts add up."
+  ],
+  [
+   14.535,
+   17.267,
+   "Then save it as an Excel workbook,"
+  ],
+  [
+   17.287,
+   18.562,
+   "so it stays that way."
+  ]
+ ],
+ "s7": [
+  [
+   0,
+   1.523,
+   "Now change the tool."
+  ],
+  [
+   1.823,
+   5.261,
+   "Ask the AI to also show the number of rows,"
+  ],
+  [
+   5.261,
+   6.46,
+   "and the totals."
+  ],
+  [
+   6.86,
+   9.382,
+   "Save the new files over the old ones,"
+  ],
+  [
+   9.382,
+   10.746,
+   "and click this round"
+  ],
+  [
+   10.746,
+   12.45,
+   "arrow to reload the tool."
+  ],
+  [
+   12.85,
+   15.811,
+   "Reload the statement page, save again,"
+  ],
+  [
+   15.831,
+   17.31,
+   "and there they are:"
+  ],
+  [
+   17.33,
+   19.485,
+   "ten rows, and both totals."
+  ],
+  [
+   19.886,
+   23.206,
+   "If it breaks, tell the AI what you saw,"
+  ],
+  [
+   23.226,
+   24.771,
+   "and reload its fix."
+  ]
+ ],
+ "s8": [
+  [
+   0,
+   2.216,
+   "So what can the tool see?"
+  ],
+  [
+   2.616,
+   5.672,
+   "Only the tab where you click its icon."
+  ]
+ ],
+ "s9": [
+  [
+   0,
+   1.059,
+   "Now the catch."
+  ],
+  [
+   1.359,
+   3.484,
+   "It saves only what's on the page."
+  ],
+  [
+   3.883,
+   7.341,
+   "If the statement runs over five pages,"
+  ],
+  [
+   7.361,
+   10.756,
+   "you save five times, and get five files."
+  ],
+  [
+   11.056,
+   14.053,
+   "So join all five, and check both totals"
+  ],
+  [
+   14.053,
+   16.512,
+   "against the statement's summary."
+  ],
+  [
+   16.913,
+   18.858,
+   "Ours can't read a PDF,"
+  ],
+  [
+   18.878,
+   21.093,
+   "and some websites won't work with it."
+  ],
+  [
+   21.492,
+   23.987,
+   "And if a number is wrong on the page,"
+  ],
+  [
+   23.987,
+   25.875,
+   "it's wrong in your file too."
+  ]
+ ],
+ "s10": [
+  [
+   0,
+   2.885,
+   "Before client work, ask your IT team"
+  ],
+  [
+   2.885,
+   5.529,
+   "to check what it reads and sends."
+  ],
+  [
+   5.929,
+   9.058,
+   "And don't load a folder someone sends you,"
+  ],
+  [
+   9.078,
+   11.279,
+   "unless your IT team has checked it."
+  ]
+ ],
+ "s11": [
+  [
+   0,
+   2.425,
+   "The same kind of shortcut works for"
+  ],
+  [
+   2.425,
+   4.85,
+   "many repeated jobs in your browser."
+  ],
+  [
+   5.25,
+   7.971,
+   "Hiring? Make a tool that highlights the"
+  ],
+  [
+   7.971,
+   10.692,
+   "skills you need on an application page."
+  ],
+  [
+   11.093,
+   14.061,
+   "Need lots of pictures from one web page?"
+  ],
+  [
+   14.081,
+   15.995,
+   "Make one that saves them together."
+  ],
+  [
+   16.395,
+   18.384,
+   "Checking invoices? Make one"
+  ],
+  [
+   18.384,
+   20.447,
+   "that marks repeated numbers."
+  ],
+  [
+   20.897,
+   23.49,
+   "There may be a ready-made tool already,"
+  ],
+  [
+   23.49,
+   25.684,
+   "but yours follows your own rules."
+  ]
+ ],
+ "s12": [
+  [
+   0,
+   2.454,
+   "If your team needs your tool too,"
+  ],
+  [
+   2.474,
+   5.063,
+   "ask your IT team to help you share it."
+  ],
+  [
+   5.463,
+   8.434,
+   "And if it solves a bigger problem,"
+  ],
+  [
+   8.454,
+   10.18,
+   "you can publish it on"
+  ],
+  [
+   10.2,
+   11.5,
+   "Google's Chrome Web Store"
+  ],
+  [
+   11.55,
+   13.634,
+   "after it passes Google's review."
+  ],
+  [
+   14.084,
+   16.171,
+   "But start with one small"
+  ],
+  [
+   16.171,
+   18.345,
+   "job you still do by hand."
+  ],
+  [
+   18.844,
+   21.226,
+   "Follow GrowXQ for the next lesson."
+  ]
+ ]
+}

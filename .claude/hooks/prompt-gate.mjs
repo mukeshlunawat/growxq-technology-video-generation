@@ -8,10 +8,11 @@
 //     -> .claude/state/go/_pending.json; the next spend/render command claims it for that video (guard.mjs).
 // - "cancel GO" / "revoke GO" / "no GO" (the whole message): removes a pending GO that was not used yet.
 // - "commit" / "push" in the owner's message (not negated)  -> .claude/state/git-<session>.json
+// A GO sent to the owner's own Telegram bot is checked in guard.mjs (telegramApprovals in lib.mjs), not here.
 // Claude cannot write .claude/state itself (guard.mjs denies it).
 import fs from 'node:fs';
 import path from 'node:path';
-import { GO_DIR, STATE, readInput, readJson, writeJson } from './lib.mjs';
+import { GO_DIR, STATE, TG_MARK, goKind, readInput, readJson, writeJson } from './lib.mjs';
 
 const input = await readInput();
 const prompt = String(input.prompt ?? '');
@@ -19,7 +20,7 @@ const now = Date.now();
 const notes = [];
 
 // Text the harness injects for agents, other sessions and background tasks: never the owner's own words.
-const INJECTED = /<agent-message\b|<cross-session-message\b|<task-notification\b|<telegram-reply\b|\[Subagent hand-back\]|Another Claude session sent a message|SYSTEM NOTIFICATION - NOT USER INPUT|<teammate-message\b/i;
+const INJECTED = /<agent-message\b|<cross-session-message\b|<task-notification\b|<telegram-reply\b|<channel\s|\[Subagent hand-back\]|Another Claude session sent a message|SYSTEM NOTIFICATION - NOT USER INPUT|<teammate-message\b/i;
 if (INJECTED.test(prompt)) process.exit(0);
 
 // The owner's typed text only: drop pasted blocks and quoted lines, which may carry other people's words.
@@ -29,15 +30,14 @@ const own = prompt
   .trim();
 
 const pendingFile = path.join(GO_DIR, '_pending.json');
-if (/^(cancel|revoke|undo|no)\s+go[.!\s]*$/i.test(own)) {
+const kind = goKind(own);
+if (kind === 'cancel') {
+  writeJson(TG_MARK, { ...readJson(TG_MARK), cancelledAt: now }); // also withdraws an unused Telegram GO
   if (fs.existsSync(pendingFile)) { fs.rmSync(pendingFile); notes.push('Pending GO cancelled by the owner. Voice and renders are locked again until the owner says GO.'); }
   else notes.push('There was no pending GO to cancel.');
 } else {
-  const endToEnd = /^(please\s+)?(go\s+ahead\s+and\s+)?produce (it |this |the video )?end[- ]to[- ]end\b/i.test(own);
-  const go = endToEnd
-    || /^\s*go[.!\s]*$/i.test(own)          // just "go"
-    || /^GO(?![A-Za-z])/.test(own);         // starts with the capitalised word GO
-  if (go) {
+  const endToEnd = kind === 'end-to-end';
+  if (kind) {
     writeJson(pendingFile, { at: now, endToEnd, excerpt: own.slice(0, 200) });
     notes.push(`Owner GO recorded${endToEnd ? ' (end to end: assembly also allowed)' : ''}. Voice generation and renders for the current video are now unlocked.`);
   }

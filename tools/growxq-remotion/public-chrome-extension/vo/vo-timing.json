@@ -1,0 +1,350 @@
+{
+ "s1": {
+  "total": 18.421,
+  "starts": [
+   0,
+   4.868,
+   10.265,
+   15.677
+  ],
+  "lens": [
+   4.468,
+   4.997,
+   4.912,
+   2.744
+  ],
+  "raw": [
+   4.021,
+   4.498,
+   4.421,
+   2.469
+  ],
+  "text": [
+   "One website gives you the same boring job, every visit.",
+   "You copy the table, paste it into Excel, and fix the numbers.",
+   "Now picture a small assistant in your browser, doing it when you press a button.",
+   "You can build it yourself, with no code."
+  ]
+ },
+ "s2": {
+  "total": 20.545,
+  "starts": [
+   0,
+   2.06,
+   7.157,
+   13.147,
+   18.45
+  ],
+  "lens": [
+   1.71,
+   4.697,
+   5.39,
+   4.903,
+   2.095
+  ],
+  "raw": [
+   1.539,
+   4.228,
+   4.851,
+   4.413,
+   1.886
+  ],
+  "text": [
+   "It's called a Chrome extension.",
+   "Think of it as your own shortcut, for a browser job you keep repeating.",
+   "Your extensions sit here, behind the puzzle piece, next to the address bar.",
+   "Ours takes a table from a web page, and saves a clean file for Excel.",
+   "It's for pages with no download button."
+  ]
+ },
+ "s3": {
+  "total": 31.463,
+  "starts": [
+   0,
+   4.392,
+   9.539,
+   14.969,
+   18.706,
+   25.378,
+   29.149
+  ],
+  "lens": [
+   3.992,
+   4.847,
+   5.13,
+   3.287,
+   6.222,
+   3.321,
+   2.314
+  ],
+  "raw": [
+   3.593,
+   4.363,
+   4.617,
+   2.958,
+   5.6,
+   2.989,
+   2.082
+  ],
+  "text": [
+   "Open the AI chat you already use, and explain the job.",
+   "Say which table you want, and that the file must open cleanly in Excel.",
+   "Excel turns any digit after the fifteenth into a zero.",
+   "So ask for long numbers to stay whole.",
+   "Then two rules for the tool: it works only when you click, and sends nothing anywhere.",
+   "Give it made-up sample rows, never client data.",
+   "The full wording is in the description."
+  ]
+ },
+ "s4": {
+  "total": 20.49,
+  "starts": [
+   0,
+   4.527,
+   9.114,
+   13.284
+  ],
+  "lens": [
+   4.127,
+   4.187,
+   3.72,
+   7.205
+  ],
+  "raw": [
+   3.714,
+   3.769,
+   3.348,
+   6.485
+  ],
+  "text": [
+   "You get four small files, and you don't have to read the code.",
+   "This one's the ID card, which says what the tool may do.",
+   "The other three make the little window and do the saving.",
+   "Save all four into one new folder, keep their names exactly, and don't move that folder afterwards."
+  ]
+ },
+ "s5": {
+  "total": 20.1,
+  "starts": [
+   0,
+   5.959,
+   9.179,
+   12.543,
+   17.679
+  ],
+  "lens": [
+   5.559,
+   2.92,
+   2.914,
+   4.686,
+   2.421
+  ],
+  "raw": [
+   5.003,
+   2.628,
+   2.623,
+   4.217,
+   2.179
+  ],
+  "text": [
+   "In Chrome, open the three-dot menu, Extensions, then Manage extensions.",
+   "Turn on Developer mode, and keep it on.",
+   "It lets you use a tool you made yourself.",
+   "Now click Load unpacked, which just means, load it from a folder.",
+   "Choose yours, and your tool appears."
+  ]
+ },
+ "s6": {
+  "total": 18.563,
+  "starts": [
+   0,
+   2.818,
+   7.878,
+   10.846,
+   14.535
+  ],
+  "lens": [
+   2.418,
+   4.559,
+   2.668,
+   3.29,
+   4.027
+  ],
+  "raw": [
+   2.177,
+   4.103,
+   2.401,
+   2.961,
+   3.625
+  ],
+  "text": [
+   "Click the puzzle piece, and pin your tool.",
+   "Open the statement in Chrome, click the icon, and press Save this table.",
+   "Now open the downloaded file in Excel.",
+   "Every digit is there, and the amounts add up.",
+   "Then save it as an Excel workbook, so it stays that way."
+  ]
+ },
+ "s7": {
+  "total": 24.77,
+  "starts": [
+   0,
+   1.823,
+   6.86,
+   12.85,
+   19.886
+  ],
+  "lens": [
+   1.523,
+   4.637,
+   5.59,
+   6.635,
+   4.885
+  ],
+  "raw": [
+   1.371,
+   4.174,
+   5.031,
+   5.972,
+   4.396
+  ],
+  "text": [
+   "Now change the tool.",
+   "Ask the AI to also show the number of rows, and the totals.",
+   "Save the new files over the old ones, and click this round arrow to reload the tool.",
+   "Reload the statement page, save again, and there they are: ten rows, and both totals.",
+   "If it breaks, tell the AI what you saw, and reload its fix."
+  ]
+ },
+ "s8": {
+  "total": 5.672,
+  "starts": [
+   0,
+   2.616
+  ],
+  "lens": [
+   2.216,
+   3.056
+  ],
+  "raw": [
+   1.995,
+   2.75
+  ],
+  "text": [
+   "So what can the tool see?",
+   "Only the tab where you click its icon."
+  ]
+ },
+ "s9": {
+  "total": 25.875,
+  "starts": [
+   0,
+   1.359,
+   3.883,
+   11.056,
+   16.913,
+   21.492
+  ],
+  "lens": [
+   1.059,
+   2.125,
+   6.873,
+   5.456,
+   4.18,
+   4.383
+  ],
+  "raw": [
+   0.953,
+   1.912,
+   6.186,
+   4.911,
+   3.762,
+   3.944
+  ],
+  "text": [
+   "Now the catch.",
+   "It saves only what's on the page.",
+   "If the statement runs over five pages, you save five times, and get five files.",
+   "So join all five, and check both totals against the statement's summary.",
+   "Ours can't read a PDF, and some websites won't work with it.",
+   "And if a number is wrong on the page, it's wrong in your file too."
+  ]
+ },
+ "s10": {
+  "total": 11.279,
+  "starts": [
+   0,
+   5.929
+  ],
+  "lens": [
+   5.529,
+   5.35
+  ],
+  "raw": [
+   4.976,
+   4.815
+  ],
+  "text": [
+   "Before client work, ask your IT team to check what it reads and sends.",
+   "And don't load a folder someone sends you, unless your IT team has checked it."
+  ]
+ },
+ "s11": {
+  "total": 25.684,
+  "starts": [
+   0,
+   5.25,
+   11.093,
+   16.395,
+   20.897
+  ],
+  "lens": [
+   4.85,
+   5.442,
+   4.902,
+   4.052,
+   4.787
+  ],
+  "raw": [
+   4.365,
+   4.898,
+   4.412,
+   3.647,
+   4.308
+  ],
+  "text": [
+   "The same kind of shortcut works for many repeated jobs in your browser.",
+   "Hiring? Make a tool that highlights the skills you need on an application page.",
+   "Need lots of pictures from one web page? Make one that saves them together.",
+   "Checking invoices? Make one that marks repeated numbers.",
+   "There may be a ready-made tool already, but yours follows your own rules."
+  ]
+ },
+ "s12": {
+  "total": 21.226,
+  "starts": [
+   0,
+   5.463,
+   14.084,
+   18.844
+  ],
+  "lens": [
+   5.063,
+   8.171,
+   4.261,
+   2.382
+  ],
+  "raw": [
+   4.556,
+   7.354,
+   3.835,
+   2.144
+  ],
+  "text": [
+   "If your team needs your tool too, ask your IT team to help you share it.",
+   "And if it solves a bigger problem, you can publish it on Google's Chrome Web Store after it passes Google's review.",
+   "But start with one small job you still do by hand.",
+   "Follow GrowXQ for the next lesson."
+  ]
+ }
+}
